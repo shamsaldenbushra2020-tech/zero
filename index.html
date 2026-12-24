@@ -1,1108 +1,2666 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>المنيو الإلكتروني | تصميم وتطوير منصة نيزك NIZAK</title>
+<!--
+  حقوق التصميم والتطوير: منصة نيزك NIZAK
+  الموقع الرسمي: https://nayzak2026.github.io/nayzak/
+  شعار المنصة: https://nayzak2026.github.io/nayzak/img/n2.png
+  هذا القالب جزء من حلول المنيو الإلكتروني التي تقدمها منصة نيزك.
 
-  <title>لقمة بلدنا</title>
-  <style>
-    * {
-      box-sizing: border-box;
-    }
-    body {
-      margin: 0;
-      background: #fff;
-      color: #222;
-     font-family: 'Cairo', sans-serif; 
-    }
-    button, input, textarea {
-      font: inherit;
-    }
-    button {
-      cursor: pointer;
-    }
-    :root {
-      --o: #d95700;
-      --line: #e5e7eb;
-      --muted: #777;
-    }
+-->
+<meta name="description" content="قالب منيو إلكتروني للمطاعم، من تصميم وتطوير منصة نيزك NIZAK. حلول رقمية عربية لإدارة وعرض قوائم الطعام والطلبات عبر الإنترنت.">
+<meta name="author" content="NIZAK | منصة نيزك">
+<meta name="publisher" content="NIZAK | منصة نيزك">
+<meta name="creator" content="NIZAK Digital Platform">
+<meta name="application-name" content="NIZAK Restaurant Menu">
+<meta name="generator" content="NIZAK Platform - nayzak2026.github.io/nayzak/">
+<meta name="copyright" content="NIZAK Platform">
+<meta name="owner" content="NIZAK | منصة نيزك">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="googlebot" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="منصة نيزك | NIZAK">
+<meta property="og:title" content="منيو إلكتروني من تصميم منصة نيزك NIZAK">
+<meta property="og:description" content="قالب منيو إلكتروني للمطاعم، تصميم وتطوير منصة نيزك.">
+<meta property="og:url" content="https://nayzak2026.github.io/nayzak/">
+<meta property="og:image" content="https://nayzak2026.github.io/nayzak/img/n2.png">
+<meta property="og:image:alt" content="شعار منصة نيزك NIZAK">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="منصة نيزك NIZAK - حلول المنيو الإلكتروني">
+<meta name="twitter:description" content="قالب منيو إلكتروني من تصميم وتطوير منصة نيزك.">
+<meta name="twitter:image" content="https://nayzak2026.github.io/nayzak/img/n2.png">
+<link rel="icon" type="image/png" href="https://nayzak2026.github.io/nayzak/img/n2.png">
+<link rel="author" href="https://nayzak2026.github.io/nayzak/">
+<link rel="publisher" href="https://nayzak2026.github.io/nayzak/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "منصة نيزك",
+  "alternateName": "NIZAK",
+  "url": "https://nayzak2026.github.io/nayzak/",
+  "logo": "https://nayzak2026.github.io/nayzak/img/n2.png",
+  "description": "منصة نيزك تقدم حلولاً رقمية وتصاميم للواجهات الإلكترونية والمنيو الإلكتروني للمطاعم.",
+  "sameAs": ["https://nayzak2026.github.io/nayzak/"]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-    /* Header */
-    .header {
+<style>
+  :root {
+    --ink: #111827;
+    --bg: #FFFFFF;
+    --bg-subtle: #F8F9FA;
+    --panel: #FFFFFF;
+    --luxury: #00343a;
+    --luxury-hover: #002226;
+    --luxury-light: #EBF2F3;
+    --luxury-deep: #001A1E;
+    --line: #E5E7EB;
+    --muted: #6b7280;
+    --danger: #dc2626;
+    --shadow: 0 14px 35px -6px rgba(0, 52, 58, 0.08), 0 4px 6px -2px rgba(0, 52, 58, 0.03);
+    color-scheme: light only;
+  }
+
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: 'IBM Plex Sans Arabic', sans-serif; line-height: 1.75; }
+  a { color: inherit; text-decoration: none; }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+  .container { width: min(1120px, 92%); margin: auto; }
+
+  /* القائمة العلوية واللوجو */
+  header { position: sticky; top: 0; background: rgba(255, 255, 255, 0.95); border-bottom: 1px solid var(--line); z-index: 50; backdrop-filter: blur(16px); }
+  nav { display: flex; align-items: center; justify-content: space-between; padding: 14px 24px; max-width: 1120px; margin: 0 auto; gap: 16px; }
+
+  .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; cursor: pointer; min-width: 0; }
+  .brand-logo-wrap {
+    width: 46px;
+    height: 46px;
+    border-radius: 14px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    background: var(--luxury);
+    flex-shrink: 0;
+  }
+  .brand-logo-wrap svg, .brand-logo-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .brand-text { display: flex; flex-direction: column; line-height: 1.15; min-width: 0; }
+  .brand-title { font-weight: 800; font-size: 1.25rem; color: var(--luxury-deep); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .brand-subtitle { font-size: 0.68rem; font-weight: 700; color: var(--luxury); letter-spacing: 1.5px; opacity: 0.85; }
+
+  .nav-links { display: flex; gap: 22px; font-size: 0.95rem; font-weight: 600; overflow-x: auto; scrollbar-width: none; }
+  .nav-links::-webkit-scrollbar { display: none; }
+  .nav-links a { text-decoration: none; opacity: .75; white-space: nowrap; transition: opacity .2s, color .2s; }
+  .nav-links a:hover { opacity: 1; color: var(--luxury); }
+
+  .nav-cart-btn {
+    background: var(--luxury);
+    color: #FFFFFF;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 12px;
+    font-family: inherit;
+    font-weight: 700;
+    font-size: .92rem;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+    transition: all .2s;
+  }
+  .nav-cart-btn:hover { background: var(--luxury-hover); transform: translateY(-1px); }
+  .cart-badge {
+    background: #FFFFFF;
+    color: var(--luxury);
+    min-width: 22px;
+    height: 22px;
+    border-radius: 999px;
+    font-size: 0.78rem;
+    font-weight: 800;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 6px;
+  }
+
+  /* سلايدر البنر الإعلاني (820x312) */
+  .banner-slider-wrapper { padding: 24px 0 10px; }
+  .banner-slider {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 820 / 312;
+    min-height: 170px;
+    border-radius: 20px;
+    overflow: hidden;
+    background: var(--bg-subtle);
+    box-shadow: var(--shadow);
+    border: 1px solid var(--line);
+  }
+  .banner-slides { width: 100%; height: 100%; position: relative; }
+  .banner-slide {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.8s ease-in-out, visibility 0.8s;
+  }
+  .banner-slide.active { opacity: 1; visibility: visible; }
+  .banner-slide img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .banner-nav {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 42px;
+    height: 42px;
+    background: rgba(0, 0, 0, 0.55);
+    color: #fff;
+    border: none;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    z-index: 10;
+    transition: background 0.2s, transform 0.2s;
+  }
+  .banner-nav:hover { background: var(--luxury); transform: translateY(-50%) scale(1.08); }
+  .banner-nav.prev { right: 14px; }
+  .banner-nav.next { left: 14px; }
+  .banner-dots {
+    position: absolute;
+    bottom: 12px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 8px;
+    z-index: 10;
+  }
+  .banner-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.6);
+    border: 1px solid rgba(0, 0, 0, 0.15);
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  .banner-dot.active { width: 28px; border-radius: 10px; background: #FFFFFF; }
+
+  /* الهيرو والوصف */
+  .hero { position: relative; overflow: hidden; padding: 44px 0 48px; border-bottom: 1px solid var(--line); }
+  .eyebrow { color: var(--luxury); font-weight: 700; font-size: .9rem; margin-bottom: 10px; letter-spacing: .5px; }
+  h1 { font-size: clamp(2rem, 4vw, 3rem); line-height: 1.25; margin: 0 0 14px; font-weight: 800; color: var(--luxury-deep); }
+  .hero p.lead { font-size: 1.1rem; opacity: .78; max-width: 65ch; margin: 0; }
+
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 12px 24px; border-radius: 12px; font-family: inherit; font-weight: 700; text-decoration: none; font-size: .96rem; border: 1px solid transparent; cursor: pointer; transition: all .2s; }
+  .btn-primary { background: var(--luxury); color: #FFFFFF; }
+  .btn-primary:hover { background: var(--luxury-hover); transform: translateY(-1px); }
+
+  /* شريط الأقسام السريع */
+  .cat-strip-wrap { position: sticky; top: 75px; z-index: 40; background: rgba(255,255,255,.94); backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); padding: 12px 0; }
+  .cat-strip { display: flex; gap: 10px; overflow-x: auto; scrollbar-width: none; }
+  .cat-strip::-webkit-scrollbar { display: none; }
+  .cat-pill {
+    padding: 8px 18px;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    background: #fff;
+    color: var(--ink);
+    font-family: inherit;
+    font-weight: 600;
+    font-size: .9rem;
+    white-space: nowrap;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all .2s;
+  }
+  .cat-pill:hover, .cat-pill.active { background: var(--luxury); color: #fff; border-color: var(--luxury); }
+
+  /* أقسام المنيو وبطاقات الأصناف */
+  .menu-section { padding: 64px 0; }
+  .menu-section:nth-of-type(even) { background: var(--bg-subtle); }
+  .section-head { margin-bottom: 32px; }
+  h2 { font-size: 1.9rem; margin: 0 0 6px; font-weight: 800; color: var(--luxury-deep); }
+  .grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 18px; overflow: hidden; display: flex; flex-direction: column; box-shadow: var(--shadow); transition: transform .25s ease; }
+  .card:hover { transform: translateY(-4px); }
+  .card .thumb { width: 100%; aspect-ratio: 4/3; background: var(--bg-subtle); display: flex; align-items: center; justify-content: center; overflow: hidden; border-bottom: 1px solid var(--line); }
+  .card .thumb img { width: 100%; height: 100%; object-fit: cover; }
+  .card .thumb svg { width: 48px; height: 48px; opacity: .25; stroke: var(--luxury); }
+  .card .body { padding: 20px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+  .card h3 { margin: 0; font-size: 1.15rem; font-weight: 700; color: var(--ink); }
+  .card .meta { font-size: .88rem; opacity: .7; min-height: 1.4em; }
+  .card-foot { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: auto; padding-top: 10px; }
+  .card .price { font-weight: 800; color: var(--luxury); font-size: 1.2rem; }
+  .add-cart-btn {
+    border: none;
+    background: var(--luxury);
+    color: #fff;
+    padding: 9px 14px;
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: .88rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all .2s;
+  }
+  .add-cart-btn:hover { background: var(--luxury-hover); }
+
+  /* زر عرض السلة العائم */
+  .floating-cart {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 60;
+    border: none;
+    border-radius: 999px;
+    background: var(--luxury-deep);
+    color: #fff;
+    padding: 13px 24px;
+    font-family: inherit;
+    font-weight: 700;
+    font-size: .96rem;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+    box-shadow: 0 12px 30px rgba(0,0,0,.28);
+    transition: opacity .2s, transform .2s;
+  }
+  .floating-cart.hidden { opacity: 0; pointer-events: none; transform: translate(-50%, 16px); }
+
+  /* نافذة السلة (Modal) */
+  .modal-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(17, 24, 39, 0.55);
+    backdrop-filter: blur(4px);
+    z-index: 100;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+  }
+  .modal-backdrop.open { display: flex; }
+  .modal-box {
+    background: #fff;
+    width: min(100%, 540px);
+    max-height: 90vh;
+    border-radius: 22px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 25px 60px rgba(0,0,0,.25);
+  }
+  .modal-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 18px 22px;
+    border-bottom: 1px solid var(--line);
+  }
+  .modal-head h3 { margin: 0; font-size: 1.2rem; color: var(--luxury-deep); }
+  .close-btn {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    border: none;
+    background: var(--bg-subtle);
+    font-size: 1.2rem;
+    cursor: pointer;
+    color: var(--ink);
+  }
+  .modal-body { padding: 18px 22px; overflow-y: auto; display: flex; flex-direction: column; gap: 18px; }
+
+  .cart-empty { text-align: center; padding: 34px 12px; color: #6b7280; }
+  .cart-item {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 10px;
+    align-items: center;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .cart-item:last-child { border-bottom: none; }
+  .cart-item-title { font-weight: 700; font-size: .98rem; }
+  .cart-item-price { font-size: .85rem; color: var(--luxury); font-weight: 600; }
+  .qty-controls { display: flex; align-items: center; gap: 8px; }
+  .qty-btn {
+    width: 30px;
+    height: 30px;
+    border-radius: 8px;
+    border: 1px solid var(--line);
+    background: var(--bg-subtle);
+    font-weight: 800;
+    cursor: pointer;
+  }
+  .qty-btn:hover { border-color: var(--luxury); color: var(--luxury); }
+  .del-btn {
+    border: none;
+    background: #fee2e2;
+    color: var(--danger);
+    padding: 6px 10px;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: .8rem;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .cart-total-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--luxury-light);
+    padding: 14px 16px;
+    border-radius: 14px;
+    font-weight: 800;
+    color: var(--luxury-deep);
+    font-size: 1.08rem;
+  }
+
+  /* نموذج إكمال الطلب داخل السلة */
+  .checkout-form { display: flex; flex-direction: column; gap: 12px; border-top: 1px solid var(--line); padding-top: 16px; }
+  .field { display: flex; flex-direction: column; gap: 6px; }
+  label { font-size: .88rem; font-weight: 700; }
+  input, textarea {
+    padding: 11px 14px;
+    border: 1px solid var(--line);
+    border-radius: 11px;
+    font-family: inherit;
+    font-size: .95rem;
+    background: var(--bg-subtle);
+    width: 100%;
+  }
+  input:focus, textarea:focus { outline: none; border-color: var(--luxury); background: #fff; }
+  textarea { resize: vertical; min-height: 78px; }
+
+  .delivery-toggle { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .delivery-option {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 11px;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: 700;
+    font-size: .92rem;
+    background: var(--bg-subtle);
+    transition: all .2s;
+  }
+  .delivery-option input { width: auto; accent-color: var(--luxury); }
+  .delivery-option.selected { border-color: var(--luxury); background: var(--luxury-light); color: var(--luxury-deep); }
+
+  .form-error { color: var(--danger); font-size: .86rem; font-weight: 600; display: none; }
+  .toast {
+    position: fixed;
+    top: 86px;
+    left: 50%;
+    transform: translateX(-50%) translateY(-10px);
+    background: var(--luxury-deep);
+    color: #fff;
+    padding: 10px 18px;
+    border-radius: 999px;
+    font-size: .9rem;
+    font-weight: 600;
+    opacity: 0;
+    pointer-events: none;
+    transition: all .25s;
+    z-index: 120;
+  }
+  .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+  /* تنسيق الفوتر المأخوذ من styles_3.css */
+  footer {
+    border-top: 1px solid var(--line);
+    padding: 30px 0;
+    color: var(--muted);
+    background: var(--bg-subtle);
+  }
+  .foot {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+  }
+  .foot-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--luxury-deep);
+  }
+  .foot-brand img {
+    width: 44px;
+    height: 44px;
+    object-fit: contain;
+  }
+
+  @media (max-width: 820px) {
+    .banner-slider { aspect-ratio: 16 / 9; }
+    .grid3 { grid-template-columns: 1fr 1fr; }
+    .nav-links { display: none; }
+  }
+  @media (max-width: 800px) {
+    .foot {
+      flex-direction: column;
       text-align: center;
-      padding: 24px 20px 12px;
     }
-    .brand {
-      display: inline-flex;
-      align-items: center;
-      gap: 12px;
-    }
-    .brand img {
-      width: 74px;
-      height: 74px;
-      border-radius: 50%;
-      object-fit: cover;
-    }
-    .brand h1 {
-      margin: 0;
-      color: var(--o);
-      font-size: 31px;
-    }
-    .brand p {
-      margin: 5px 0;
-      color: #777;
-      font-size: 14px;
-    }
-
-    /* Categories & Search */
-    .categories {
-      display: flex;
-      gap: 10px;
-      overflow: auto;
-      padding: 0 30px 15px;
-      max-width: 1180px;
-      margin: auto;
-    }
-    .cat {
-      min-width: 120px;
-      height: 52px;
-      border: 1px solid var(--line);
-      background: #fff;
-      border-radius: 12px;
-    }
-    .cat.active {
-      background: var(--o);
-      border-color: var(--o);
-      color: #fff;
-    }
-    .search {
-      max-width: 1180px;
-      margin: 0 auto 20px;
-      padding: 0 30px;
-    }
-    .searchbox {
-      height: 52px;
-      border: 1px solid var(--line);
-      border-radius: 11px;
-      display: flex;
-      align-items: center;
-      padding: 0 15px;
-    }
-    .searchbox input {
-      width: 100%;
-      border: 0;
-      outline: 0;
-    }
-    .searchbox span {
-      font-size: 24px;
-    }
-
-    /* Products Grid */
-    .page {
-      max-width: 1180px;
-      margin: auto;
-      padding: 0 30px 140px;
-    }
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 18px;
-    }
-    .card {
-      border: 1px solid #e9e9e9;
-      border-radius: 15px;
-      overflow: hidden;
-      box-shadow: 0 2px 10px #00000009;
-      position: relative;
-    }
-    .card img {
-      width: 100%;
-      height: 190px;
-      object-fit: cover;
-      display: block;
-    }
-    .favorite {
-      position: absolute;
-      top: 10px;
-      right: 10px;
-      width: 38px;
-      height: 38px;
-      border: 1px solid #eee;
-      border-radius: 50%;
-      background: #fff;
-      color: var(--o);
-      font-size: 23px;
-    }
-    .cardbody {
-      padding: 13px;
-    }
-    .card h3 {
-      margin: 0 0 10px;
-      font-size: 17px;
-    }
-    .cardrow {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-    .price {
-      font-size: 18px;
-      font-weight: 700;
-      color: var(--o);
-    }
-    .add {
-      width: 43px;
-      height: 43px;
-      border: 0;
-      border-radius: 50%;
-      background: var(--o);
-      color: #fff;
-      font-size: 28px;
-    }
-
-    /* Cart Widget & Sheet */
-    .floating-cart {
-      position: fixed;
-      top: 24px;
-      left: 25px;
-      width: 61px;
-      height: 61px;
-      border: 0;
-      border-radius: 50%;
-      background: #fff;
-      box-shadow: 0 5px 18px #0002;
-      z-index: 30;
-      font-size: 28px;
-    }
-    .cart-count {
-      position: absolute;
-      top: -2px;
-      right: -1px;
-      width: 24px;
-      height: 24px;
-      border-radius: 50%;
-      background: #e22;
-      color: #fff;
-      font-size: 12px;
-      display: grid;
-      place-items: center;
-      font-weight: bold;
-    }
-    .overlay {
-      position: fixed;
-      inset: 0;
-      background: #0004;
-      display: none;
-      z-index: 40;
-    }
-    .modal-overlay {
-      position: fixed;
-      inset: 0;
-      background: transparent;
-      display: none;
-      z-index: 100;
-    }
-    .overlay.open {
-      display: block;
-    }
-    .cart-sheet {
-      position: fixed;
-      z-index: 50;
-      left: 50%;
-      bottom: 0;
-      transform: translate(-50%, 105%);
-      width: min(920px, 100%);
-      max-height: 88vh;
-      overflow: auto;
-      background: #fff;
-      border-radius: 24px 24px 0 0;
-      box-shadow: 0 -10px 35px #0003;
-      transition: .25s;
-    }
-    .cart-sheet.open {
-      transform: translate(-50%, 0);
-    }
-    .handle {
-      width: 70px;
-      height: 5px;
-      background: #ddd;
-      border-radius: 20px;
-      margin: 10px auto;
-    }
-    .cart-head {
-      display: flex;
-      justify-content: center;
-      position: relative;
-      padding: 10px 28px 16px;
-    }
-    .cart-head h2 {
-      margin: 0;
-      font-size: 22px;
-    }
-    .cart-head h2 span {
-      color: var(--o);
-    }
-    .close {
-      position: absolute;
-      right: 20px;
-      top: 7px;
-      width: 42px;
-      height: 42px;
-      border: 0;
-      border-radius: 10px;
-      background: #f5f6f7;
-      font-size: 27px;
-    }
-    .cart-list {
-      padding: 0 28px;
-    }
-    .cart-item {
-      display: grid;
-      grid-template-columns: 72px 1fr auto 36px;
-      gap: 15px;
-      align-items: center;
-      border: 1px solid #e6e8eb;
-      border-radius: 12px;
-      padding: 10px;
-      margin-bottom: 10px;
-    }
-    .cart-item img {
-      width: 72px;
-      height: 72px;
-      border-radius: 10px;
-      object-fit: cover;
-    }
-    .cart-item h4 {
-      margin: 0 0 6px;
-    }
-    .trash {
-      border: 0;
-      background: #fff;
-      color: #f21f2b;
-      font-size: 23px;
-    }
-    .qty {
-      display: flex;
-      border: 1px solid #e0e2e5;
-      border-radius: 9px;
-      overflow: hidden;
-      width: max-content;
-    }
-    .qty button {
-      width: 35px;
-      height: 34px;
-      border: 0;
-      background: #fff;
-    }
-    .qty span {
-      width: 30px;
-      text-align: center;
-      padding-top: 8px;
-    }
-
-    /* Delivery & Checkout */
-    .delivery {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 14px;
-      padding: 20px 28px 12px;
-    }
-    .choice {
-      border: 1px solid #e1e4e8;
-      border-radius: 12px;
-      padding: 17px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      background: #fff;
-    }
-    .choice.selected {
-      border-color: var(--o);
-      background: #fff9f5;
-    }
-    .check {
-      width: 24px;
-      height: 24px;
-      border: 2px solid #aaa;
-      border-radius: 5px;
-      text-align: center;
-    }
-    .selected .check {
-      background: var(--o);
-      border-color: var(--o);
-      color: #fff;
-    }
-    .fee {
-      margin: 0 28px 15px;
-      padding: 13px;
-      background: #f1f7ff;
-      color: #1755a1;
-      border-radius: 10px;
-    }
-    .totalbar {
-      border-top: 1px solid #eee;
-      padding: 18px 28px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 20px;
-    }
-    .totalbar strong {
-      font-size: 25px;
-      color: #15943b;
-    }
-    .checkout, .send {
-      height: 52px;
-      border: 0;
-      border-radius: 10px;
-      background: var(--o);
-      color: #fff;
-      padding: 0 30px;
-      font-weight: bold;
-    }
-
-    /* Modal Structure */
-    .modal-overlay {
-      align-items: center;
-      justify-content: center;
-      padding: 20px;
-    }
-    .modal-overlay.open {
-      display: flex;
-    }
-    .modal {
-      position: relative;
-      z-index: 110;
-      width: min(470px, 100%);
-      background: #fff;
-      border-radius: 18px;
-      padding: 24px;
-      box-shadow: 0 12px 35px #0003;
-    }
-    .modal h3 {
-      margin: 0 0 20px;
-    }
-    .field {
-      margin-bottom: 14px;
-    }
-    .field label {
-      display: block;
-      font-size: 13px;
-      margin-bottom: 7px;
-    }
-    .field input, .field textarea {
-      width: 100%;
-      border: 1px solid #ddd;
-      border-radius: 10px;
-      padding: 12px;
-      outline: 0;
-    }
-    .field input {
-      height: 48px;
-    }
-    .field textarea {
-      min-height: 90px;
-    }
-    .location {
-      display: none;
-    }
-    .location.open {
-      display: block;
-    }
-    .actions {
-      display: flex;
-      gap: 10px;
-    }
-    .actions button {
-      flex: 1;
-      height: 48px;
-      border: 0;
-      border-radius: 10px;
-    }
-    .cancel {
-      background: #f2f3f4;
-    }
-
-    /* Logo Placeholder & Media Queries */
-    .logo-placeholder {
-      width: 74px;
-      height: 74px;
-      border-radius: 50%;
-      background: transparent;
-    }
-
-    @media (max-width: 760px) {
-      .brand img {
-        width: 58px;
-        height: 58px;
-      }
-      .brand h1 {
-        font-size: 26px;
-      }
-      .categories, .search, .page {
-        padding-left: 14px;
-        padding-right: 14px;
-      }
-      .grid {
-        grid-template-columns: repeat(2, 1fr);
-        gap: 11px;
-      }
-      .card img {
-        height: 135px;
-      }
-      .cardbody {
-        padding: 10px;
-      }
-      .card h3 {
-        font-size: 14px;
-      }
-      .price {
-        font-size: 15px;
-      }
-      .add {
-        width: 38px;
-        height: 38px;
-        font-size: 24px;
-      }
-      .floating-cart {
-        top: 14px;
-        left: 14px;
-        width: 54px;
-        height: 54px;
-      }
-      .cart-sheet {
-        max-height: 92vh;
-      }
-      .cart-list {
-        padding: 0 14px;
-      }
-      .delivery {
-        grid-template-columns: 1fr;
-        padding: 15px 14px 10px;
-      }
-      .fee {
-        margin: 0 14px 15px;
-      }
-      .totalbar {
-        padding: 15px 14px;
-      }
-      .cart-item {
-        grid-template-columns: 58px 1fr 32px;
-        gap: 9px;
-      }
-      .cart-item img {
-        width: 58px;
-        height: 58px;
-      }
-      .cart-item .trash {
-        grid-column: 3;
-        grid-row: 1 / 3;
-      }
-      .logo-placeholder {
-        width: 58px;
-        height: 58px;
-      }
-    }
-  </style>
+  }
+  @media (max-width: 520px) {
+    .wrap { padding: 0 16px; }
+    nav { padding: 12px 16px; }
+    .banner-slider-wrapper { padding: 14px 0 0; }
+    .banner-nav { width: 34px; height: 34px; }
+    .grid3 { grid-template-columns: 1fr; }
+    .floating-cart { width: calc(100% - 32px); justify-content: space-between; }
+  }
+  #heroEyebrow:empty,#heroDescription:empty{display:none}
+  .grid3.is-list{grid-template-columns:1fr;gap:14px}
+  .is-list .card{flex-direction:row}
+  .is-list .card .thumb{width:140px;aspect-ratio:auto;flex:none;border-bottom:0;border-inline-end:1px solid var(--line)}
+  .is-list .card .body{flex:1}
+  .sizes{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+  .size-chip{border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;padding:4px 13px;font:inherit;font-size:.82rem;font-weight:700;cursor:pointer}
+  .size-chip.active{background:var(--luxury);color:#fff;border-color:var(--luxury)}
+  @media(max-width:560px){.is-list .card .thumb{width:104px}}
+</style>
 </head>
 <body>
 
-  <header class="header">
-    <div class="brand">
-      <div>
-        <h1>لقمة بلدنا</h1>
-        <p>طعام لذيذ.. تجربة لا تُنسى</p>
+<header>
+  <nav>
+    <a class="brand" href="#top">
+      <div class="brand-logo-wrap" id="brandLogoWrap"></div>
+      <div class="brand-text">
+        <span class="brand-title" id="brandName"></span>
+        <span class="brand-subtitle" id="brandSubtitle"></span>
       </div>
-      <div class="logo-placeholder" aria-label="مكان شعار المطعم"></div>
-    </div>
-  </header>
+    </a>
+    <div class="nav-links" id="navLinks" hidden></div>
+    <button type="button" class="nav-cart-btn" id="openCartHeader">
+      <span>عرض السلة</span>
+      <span class="cart-badge" id="headerCartCount">0</span>
+    </button>
+  </nav>
+</header>
 
-  <nav class="categories" id="categories"></nav>
-
-  <div class="search">
-    <div class="searchbox">
-      <input id="search" placeholder="إبحث عن صنف...">
-      <span>⌕</span>
+<div id="top" class="banner-slider-wrapper">
+  <div class="wrap">
+    <div class="banner-slider" id="mainBannerSlider">
+      <button type="button" class="banner-nav prev" id="bannerPrevBtn" aria-label="السابق">&#10095;</button>
+      <div class="banner-slides" id="bannerSlidesContainer"></div>
+      <button type="button" class="banner-nav next" id="bannerNextBtn" aria-label="التالي">&#10094;</button>
+      <div class="banner-dots" id="bannerDotsContainer"></div>
     </div>
   </div>
+</div>
 
-  <main class="page">
-    <div class="grid" id="products"></div>
-  </main>
+<section class="hero">
+  <div class="wrap">
+    <div class="eyebrow" id="heroEyebrow"></div>
+    <h1 id="heroTitle"></h1>
+    <p class="lead" id="heroDescription"></p>
+  </div>
+</section>
 
-  <button class="floating-cart" onclick="openCart()">
-    🛒<span class="cart-count" id="cartCount">0</span>
-  </button>
+<div class="cat-strip-wrap">
+  <div class="wrap">
+    <div class="cat-strip" id="categoryStrip"></div>
+  </div>
+</div>
 
-  <div class="overlay" id="overlay" onclick="closeCart()"></div>
+<main id="menuStart"></main>
 
-  <section class="cart-sheet" id="cartSheet">
-    <div class="handle"></div>
-    <div class="cart-head">
-      <h2>سلة الطلبات <span id="cartTitleCount">(0)</span></h2>
-      <button class="close" onclick="closeCart()">×</button>
+<footer>
+  <div class="container foot" style="justify-content:center;text-align:center">
+    <a class="foot-brand" href="https://nayzak2026.github.io/nayzak/" target="_blank" rel="noopener noreferrer"><strong>صنع بواسطة نيزك</strong></a>
+  </div>
+</footer>
+
+<button type="button" class="floating-cart hidden" id="floatingCartBtn">
+  <span>عرض السلة (<span id="floatCartCount">0</span>)</span>
+  <span id="floatCartTotal">0 ر.س</span>
+</button>
+
+<!-- نافذة السلة وإكمال الطلب -->
+<div class="modal-backdrop" id="cartModal" aria-hidden="true">
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="cartModalTitle">
+    <div class="modal-head">
+      <h3 id="cartModalTitle">سلة الطلب</h3>
+      <button type="button" class="close-btn" id="closeCartBtn" aria-label="إغلاق">×</button>
     </div>
-    <div class="cart-list" id="cartList"></div>
+    <div class="modal-body">
+      <div id="cartItemsContainer"></div>
 
-    <div class="delivery">
-      <button class="choice selected" id="pickup" onclick="setMethod('pickup')">
-        🏪  الاستلام من الفرع  <span class="check">✓</span>
-      </button>
-      <button class="choice" id="delivery" onclick="setMethod('delivery')">
-        🛵 توصيل <span class="check"></span>
-      </button>
-    </div>
-
-    <div class="fee" id="deliveryFee" style="display:none">
-      رسوم التوصيل: <b> 10 ريال</b>
-    </div>
-
-    <div class="totalbar">
-      <div>الإجمالي<br><small>(شامل الضريبة)</small></div>
-      <strong id="grandTotal">0 ر.س</strong>
-      <button class="checkout" onclick="checkout()">إتمام الطلب</button>
-    </div>
-  </section>
-
-  <div class="modal-overlay" id="modalOverlay">
-    <div class="modal">
-      <h3>بيانات إتمام الطلب</h3>
-      <div class="field">
-        <label>الاسم الكامل</label>
-        <input id="name" placeholder="أدخل اسمك الكامل">
+      <div class="cart-total-box" id="cartTotalBox">
+        <span id="cartTotalLabel">مجموع الطلب</span>
+        <span id="cartTotalAmount">0 ر.س</span>
       </div>
-      <div class="field">
-        <label>رقم الجوال</label>
-        <input id="phone" placeholder="05xxxxxxxx">
-      </div>
-      <div class="location" id="location">
+
+      <form class="checkout-form" id="checkoutForm" novalidate>
         <div class="field">
-          <label>موقع التوصيل</label>
-          <textarea id="address" placeholder="أدخل العنوان أو موقع التوصيل"></textarea>
+          <label for="customerName">اسم العميل *</label>
+          <input id="customerName" type="text" placeholder="أدخل اسمك الكامل" required>
+        </div>
+        <div class="field">
+          <label for="customerPhone">رقم التواصل *</label>
+          <input id="customerPhone" type="tel" inputmode="numeric" placeholder="05xxxxxxxx" required>
+        </div>
+        <div class="field">
+          <label>طريقة الاستلام *</label>
+          <div class="delivery-toggle">
+            <label class="delivery-option selected" id="optPickupLabel">
+              <input type="radio" name="fulfillment" value="استلام من الفرع" checked>
+              <span>استلام من الفرع</span>
+            </label>
+            <label class="delivery-option" id="optDeliveryLabel">
+              <input type="radio" name="fulfillment" value="توصيل">
+              <span>توصيل</span>
+            </label>
+          </div>
+        </div>
+        <div class="field" id="locationField" style="display:none;">
+          <label for="deliveryLocation">موقع التوصيل أو وصف الموقع *</label>
+          <textarea id="deliveryLocation" placeholder="مثال: حي الياسمين، شارع العليا، عمارة رقم 12، أو الصق رابط خرائط جوجل"></textarea>
+        </div>
+        <div class="form-error" id="formError"></div>
+        <button type="submit" class="btn btn-primary" style="width:100%;">إرسال تفاصيل الطلب عبر واتساب</button>
+      </form>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast">تمت إضافة الصنف إلى السلة</div>
+
+<script>
+  const RESTAURANT_DATA = {
+  "settings": {
+    "name": "لقمة بلدنا",
+    "subtitle": "luqmat baladina",
+    "whatsappNumber": "966572303810",
+    "currency": "ر.س",
+    "deliveryFee": 10,
+    "layout": "grid",
+    "template": "classic",
+    "logo": "img/6a3a261aacd459a4.webp",
+    "eyebrow": "مطعم",
+    "heroTitle": "أشهى الأطباق الطازجة تُحضّر يومياً بكل إتقان",
+    "description": "نقدّم لك تشكيلة مختارة من البرجر والمشويات والمقبلات والمشروبات الباردة بأفضل المكونات وجودة عالية.",
+    "theme": {
+      "primary": "#a65a32",
+      "primaryHover": "#743f23",
+      "light": "#f8f2ef",
+      "deep": "#532d19"
+    },
+    "sliderImages": [
+      "img/871815b43ff6bcf9.webp",
+      "img/10364c40ae797628.webp",
+      "img/b978bcb589721141.webp"
+    ]
+  },
+  "categories": [
+    {
+      "id": "x9thn5pr",
+      "name": "المشاوي"
+    },
+    {
+      "id": "xls15x1p",
+      "name": "سندويتشات"
+    },
+    {
+      "id": "xmifbhq1",
+      "name": "شاورما"
+    },
+    {
+      "id": "x3pls8hy",
+      "name": "بيتزا"
+    },
+    {
+      "id": "xm0lnadw",
+      "name": "إدامات "
+    },
+    {
+      "id": "xqjcl6sq",
+      "name": "بان كيك"
+    },
+    {
+      "id": "x5qm6q05",
+      "name": "الغداء"
+    },
+    {
+      "id": "xwurdah9",
+      "name": "المقبلات"
+    },
+    {
+      "id": "xvnk3lqj",
+      "name": "المشروبات"
+    },
+    {
+      "id": "xps7y90u",
+      "name": "العصائر"
+    }
+  ],
+  "products": [
+    {
+      "id": "xy1la8m6",
+      "categoryId": "x9thn5pr",
+      "name": "كيلو مشاوري مشكل ",
+      "description": "",
+      "price": 138,
+      "image": "img/78e48f04ade1dc61.webp",
+      "variants": []
+    },
+    {
+      "id": "xznyosgv",
+      "categoryId": "x9thn5pr",
+      "name": "نص كليو مشاوي مشكل ",
+      "description": "",
+      "price": 69,
+      "image": "img/b069b96cb78ee137.webp",
+      "variants": []
+    },
+    {
+      "id": "x8nftfly",
+      "categoryId": "x9thn5pr",
+      "name": "ربع كيلو مشكل مشاوي",
+      "description": "",
+      "price": 40,
+      "image": "img/1e35ce951a5449c9.webp",
+      "variants": []
+    },
+    {
+      "id": "xbvcsuo1",
+      "categoryId": "x9thn5pr",
+      "name": "كيلو دجاج مشكل ",
+      "description": "",
+      "price": 138,
+      "image": "img/ee19d6bc681e017f.webp",
+      "variants": []
+    },
+    {
+      "id": "x4c6ml6v",
+      "categoryId": "x9thn5pr",
+      "name": "ربع كيلو مشاوي دجاج",
+      "description": "",
+      "price": 35,
+      "image": "img/776a12e7812efdb6.webp",
+      "variants": []
+    },
+    {
+      "id": "xwvdcd87",
+      "categoryId": "x9thn5pr",
+      "name": "كيلو لحم ساده",
+      "description": "",
+      "price": 138,
+      "image": "img/333130e531220450.webp",
+      "variants": []
+    },
+    {
+      "id": "xeljs00k",
+      "categoryId": "x9thn5pr",
+      "name": "ربع كيلو مشاوي لحم",
+      "description": "",
+      "price": 40,
+      "image": "img/46a4d0ad181559ce.webp",
+      "variants": []
+    },
+    {
+      "id": "xjvim9ur",
+      "categoryId": "x9thn5pr",
+      "name": "نفر كباب دجاج",
+      "description": "",
+      "price": 28,
+      "image": "img/1048946d16fc594f.webp",
+      "variants": []
+    },
+    {
+      "id": "x80drrs2",
+      "categoryId": "x9thn5pr",
+      "name": "نفر اوصال دجاج",
+      "description": "",
+      "price": 28,
+      "image": "img/cb233e2852da153e.webp",
+      "variants": []
+    },
+    {
+      "id": "xtlri7il",
+      "categoryId": "x9thn5pr",
+      "name": "نفر اوصال لحم",
+      "description": "",
+      "price": 34,
+      "image": "img/968944c9398e42a7.webp",
+      "variants": []
+    },
+    {
+      "id": "xruzbhdl",
+      "categoryId": "x9thn5pr",
+      "name": "ربع مشاوي ريش",
+      "description": "",
+      "price": 40,
+      "image": "img/e335affc4a9e8b79.webp",
+      "variants": []
+    },
+    {
+      "id": "xwqofnn0",
+      "categoryId": "x9thn5pr",
+      "name": "ربع مشاوي طرب",
+      "description": "",
+      "price": 0,
+      "image": "img/f04a561a56266a57.webp",
+      "variants": []
+    },
+    {
+      "id": "xk1u3inl",
+      "categoryId": "x9thn5pr",
+      "name": "نفر شيش طاووق",
+      "description": "",
+      "price": 28,
+      "image": "img/2bb8756833a238bb.webp",
+      "variants": []
+    },
+    {
+      "id": "xwldzn18",
+      "categoryId": "x9thn5pr",
+      "name": "حبة كبة مشوية",
+      "description": "",
+      "price": 7,
+      "image": "img/d338e617755e6ed1.webp",
+      "variants": []
+    },
+    {
+      "id": "xecubpbb",
+      "categoryId": "x9thn5pr",
+      "name": "سمك فيلية مشوي على الفحم",
+      "description": "",
+      "price": 80,
+      "image": "img/fc08a2b974e9f6d9.webp",
+      "variants": []
+    },
+    {
+      "id": "xxut9nof",
+      "categoryId": "x9thn5pr",
+      "name": "طاجن على الفحم بالجبنة",
+      "description": "",
+      "price": 35,
+      "image": "img/b4d57073146a099b.webp",
+      "variants": []
+    },
+    {
+      "id": "xor2qvf6",
+      "categoryId": "x9thn5pr",
+      "name": "نص كيلو مشوي بالمكسرات",
+      "description": "",
+      "price": 80,
+      "image": "img/892d60b1ee172a91.webp",
+      "variants": []
+    },
+    {
+      "id": "xp8xlpra",
+      "categoryId": "x9thn5pr",
+      "name": "ربع كيلو مشاوي بالمكسرات",
+      "description": "",
+      "price": 45,
+      "image": "img/50e4c54ef8460728.webp",
+      "variants": []
+    },
+    {
+      "id": "xaywb3sh",
+      "categoryId": "x9thn5pr",
+      "name": "طاجن اوصال لحم بالفرن",
+      "description": "",
+      "price": 40,
+      "image": "img/dffdb29e04d4de09.webp",
+      "variants": []
+    },
+    {
+      "id": "x3z3hb6g",
+      "categoryId": "x9thn5pr",
+      "name": "حواوشي",
+      "description": "",
+      "price": 20,
+      "image": "img/67ee61944fd11331.webp",
+      "variants": []
+    },
+    {
+      "id": "x5u7xjsv",
+      "categoryId": "x9thn5pr",
+      "name": "نفر كباب لحم",
+      "description": "",
+      "price": 30,
+      "image": "img/5938090475aedab7.webp",
+      "variants": []
+    },
+    {
+      "id": "xrzpnif7",
+      "categoryId": "x9thn5pr",
+      "name": "مكرونه بشميل ",
+      "description": "",
+      "price": 10,
+      "image": "img/d6cb3ceaf1230f2b.webp",
+      "variants": []
+    },
+    {
+      "id": "xxuxrf61",
+      "categoryId": "x9thn5pr",
+      "name": "ربع كيلو كباب دجاج",
+      "description": "",
+      "price": 35,
+      "image": "img/0e1a622defb8c98f.webp",
+      "variants": []
+    },
+    {
+      "id": "xm6zmbw2",
+      "categoryId": "x9thn5pr",
+      "name": "ربع كيلو اوصال دجاج",
+      "description": "",
+      "price": 35,
+      "image": "img/433b9e8584ff421a.webp",
+      "variants": []
+    },
+    {
+      "id": "xvjqs30v",
+      "categoryId": "x9thn5pr",
+      "name": "ربع كيلو كباب لحم ",
+      "description": "",
+      "price": 40,
+      "image": "img/c9eafecccc20d93b.webp",
+      "variants": []
+    },
+    {
+      "id": "xvt0bd81",
+      "categoryId": "x9thn5pr",
+      "name": "(3سيخ) نفر مشكل لحم",
+      "description": "",
+      "price": 30,
+      "image": "img/f7ac03f878d3cc8f.webp",
+      "variants": []
+    },
+    {
+      "id": "xbkf48sv",
+      "categoryId": "x9thn5pr",
+      "name": "نفر مكس دجاج",
+      "description": "",
+      "price": 28,
+      "image": "img/f5e7ff12622487b0.webp",
+      "variants": []
+    },
+    {
+      "id": "xkvif2ee",
+      "categoryId": "x9thn5pr",
+      "name": "ربع كباب مكس",
+      "description": "",
+      "price": 40,
+      "image": "img/a9ab143e568a02cb.webp",
+      "variants": []
+    },
+    {
+      "id": "xilsr1ol",
+      "categoryId": "x9thn5pr",
+      "name": "ربع مكس اوصال ",
+      "description": "",
+      "price": 40,
+      "image": "img/f23a5ce00606645e.webp",
+      "variants": []
+    },
+    {
+      "id": "x4qffymg",
+      "categoryId": "x9thn5pr",
+      "name": "كفته لحم فرن",
+      "description": "",
+      "price": 35,
+      "image": "img/ddc5cf31f0d59a53.webp",
+      "variants": []
+    },
+    {
+      "id": "xorumuyg",
+      "categoryId": "x9thn5pr",
+      "name": "نص كيلو دجاج",
+      "description": "",
+      "price": 69,
+      "image": "img/88c9233ff3e42d2d.webp",
+      "variants": []
+    },
+    {
+      "id": "xcpbvi15",
+      "categoryId": "x9thn5pr",
+      "name": "طاجن اوصال دجاج",
+      "description": "",
+      "price": 35,
+      "image": "img/38331dacd989dcf9.webp",
+      "variants": []
+    },
+    {
+      "id": "x09cakpz",
+      "categoryId": "x9thn5pr",
+      "name": "كفة دجاج فرن",
+      "description": "",
+      "price": 30,
+      "image": "img/f066c8e48b470c1d.webp",
+      "variants": []
+    },
+    {
+      "id": "xqeirz5l",
+      "categoryId": "xls15x1p",
+      "name": "ساندويتش اوصال لحم",
+      "description": "",
+      "price": 15,
+      "image": "img/5ba9be0847c8b5ae.webp",
+      "variants": []
+    },
+    {
+      "id": "xrak4ev0",
+      "categoryId": "xls15x1p",
+      "name": "سندويتش كباب لحم",
+      "description": "",
+      "price": 15,
+      "image": "img/7ffee369c22423e7.webp",
+      "variants": []
+    },
+    {
+      "id": "x70qin6f",
+      "categoryId": "xls15x1p",
+      "name": "سندويتش كباب دجاج",
+      "description": "",
+      "price": 13,
+      "image": "img/0d518215dcf40bc2.webp",
+      "variants": []
+    },
+    {
+      "id": "xbpzjy8k",
+      "categoryId": "xls15x1p",
+      "name": "سندويتش كباب اوصال",
+      "description": "",
+      "price": 13,
+      "image": "img/1cae9278576a1605.webp",
+      "variants": []
+    },
+    {
+      "id": "x8hnq7i8",
+      "categoryId": "xls15x1p",
+      "name": "سندويتش شيش طاووق",
+      "description": "",
+      "price": 15,
+      "image": "img/d600f809d5439674.webp",
+      "variants": []
+    },
+    {
+      "id": "xi29p5n4",
+      "categoryId": "xls15x1p",
+      "name": "دبل سندويتش كباب لحم",
+      "description": "",
+      "price": 25,
+      "image": "img/a0c1aa4f6ad0e4b2.webp",
+      "variants": []
+    },
+    {
+      "id": "x6bvzer1",
+      "categoryId": "xls15x1p",
+      "name": "دبل سندويتش اوصال لحم",
+      "description": "",
+      "price": 25,
+      "image": "img/9af8d98ecb5163df.webp",
+      "variants": []
+    },
+    {
+      "id": "xydjcfl6",
+      "categoryId": "xmifbhq1",
+      "name": "سندويتش شاورما صغير",
+      "description": "",
+      "price": 7,
+      "image": "img/6df9fbc3b50ecff5.webp",
+      "variants": []
+    },
+    {
+      "id": "xp2mukc4",
+      "categoryId": "xmifbhq1",
+      "name": "سندويتش شاورما صاروخ",
+      "description": "",
+      "price": 10,
+      "image": "img/a891acdc1eea060c.webp",
+      "variants": []
+    },
+    {
+      "id": "x5ogy6oo",
+      "categoryId": "xmifbhq1",
+      "name": "لوزين عربي صغير",
+      "description": "",
+      "price": 19,
+      "image": "img/6f4dc00638d4043b.webp",
+      "variants": []
+    },
+    {
+      "id": "xohrjbvz",
+      "categoryId": "xmifbhq1",
+      "name": "لوزين عربي وسط",
+      "description": "",
+      "price": 24,
+      "image": "img/102c30f1d85b3090.webp",
+      "variants": []
+    },
+    {
+      "id": "xl899nc5",
+      "categoryId": "xmifbhq1",
+      "name": "لوزين عربي دبل",
+      "description": "",
+      "price": 30,
+      "image": "img/033483e6675274eb.webp",
+      "variants": []
+    },
+    {
+      "id": "xp72q6kp",
+      "categoryId": "xmifbhq1",
+      "name": "اسكندر عربي بالفرن - صغير",
+      "description": "",
+      "price": 19,
+      "image": "img/0226849d45666ab2.webp",
+      "variants": []
+    },
+    {
+      "id": "x1l4ucus",
+      "categoryId": "xmifbhq1",
+      "name": "اسكندر عربي -وسط",
+      "description": "",
+      "price": 24,
+      "image": "img/f8b83c4a4cc3773d.webp",
+      "variants": []
+    },
+    {
+      "id": "xrjop8zg",
+      "categoryId": "xmifbhq1",
+      "name": "اسكندر عربي - دبل",
+      "description": "",
+      "price": 30,
+      "image": "img/cf60070c89469242.webp",
+      "variants": []
+    },
+    {
+      "id": "xy7fps80",
+      "categoryId": "xmifbhq1",
+      "name": "اسكندر عربي -عائلي",
+      "description": "",
+      "price": 75,
+      "image": "img/9d8792368799133a.webp",
+      "variants": []
+    },
+    {
+      "id": "xt112k2a",
+      "categoryId": "xmifbhq1",
+      "name": "قرموشة",
+      "description": "",
+      "price": 25,
+      "image": "img/15124bff68f6caf2.webp",
+      "variants": []
+    },
+    {
+      "id": "xnlnquzv",
+      "categoryId": "xmifbhq1",
+      "name": "جامبو عربي",
+      "description": "",
+      "price": 17,
+      "image": "img/7dbedc885bb3bbc6.webp",
+      "variants": []
+    },
+    {
+      "id": "x6p0uvu6",
+      "categoryId": "xmifbhq1",
+      "name": "كرسبي رول",
+      "description": "",
+      "price": 20,
+      "image": "img/9ec596896c903fe3.webp",
+      "variants": []
+    },
+    {
+      "id": "xymijyvx",
+      "categoryId": "xmifbhq1",
+      "name": "شيكن فرايز",
+      "description": "",
+      "price": 20,
+      "image": "img/41f042f13441b766.webp",
+      "variants": []
+    },
+    {
+      "id": "xw7u9psb",
+      "categoryId": "xmifbhq1",
+      "name": "شاورما فرط",
+      "description": "",
+      "price": 20,
+      "image": "img/68cbff80ae679782.webp",
+      "variants": []
+    },
+    {
+      "id": "xg0vsn57",
+      "categoryId": "xmifbhq1",
+      "name": "بشكا إطالي فرن",
+      "description": "",
+      "price": 24,
+      "image": "img/a98ad0fdf0989372.webp",
+      "variants": []
+    },
+    {
+      "id": "xpytc5ea",
+      "categoryId": "xmifbhq1",
+      "name": "برجر فرن شاورما",
+      "description": "",
+      "price": 17,
+      "image": "img/f852952c829bdfa4.webp",
+      "variants": []
+    },
+    {
+      "id": "xae2ajev",
+      "categoryId": "xmifbhq1",
+      "name": "برجر فرن شاورما دبل",
+      "description": "",
+      "price": 28,
+      "image": "img/015c4e3827c7a538.webp",
+      "variants": []
+    },
+    {
+      "id": "x3a9fuse",
+      "categoryId": "xmifbhq1",
+      "name": "عائلي صاج",
+      "description": "",
+      "price": 40,
+      "image": "img/65e3afe8fa54bb0f.webp",
+      "variants": []
+    },
+    {
+      "id": "xy1gf2r6",
+      "categoryId": "xmifbhq1",
+      "name": "كبة مقلية",
+      "description": "",
+      "price": 3,
+      "image": "img/f0a7fa26db43e369.webp",
+      "variants": []
+    },
+    {
+      "id": "xwx2oen4",
+      "categoryId": "xmifbhq1",
+      "name": "بطاطا",
+      "description": "",
+      "price": 5,
+      "image": "img/a8e7f3da7e6b065b.webp",
+      "variants": [
+        {
+          "id": "x45gli28",
+          "name": "صغير",
+          "price": 5
+        }
+      ]
+    },
+    {
+      "id": "xfuowdap",
+      "categoryId": "xmifbhq1",
+      "name": "بطاطا تشكن فرايز",
+      "description": "",
+      "price": 5,
+      "image": "img/07844026a77a5418.webp",
+      "variants": []
+    },
+    {
+      "id": "xj9gx8lq",
+      "categoryId": "xmifbhq1",
+      "name": "صحن شاورما ",
+      "description": "",
+      "price": 5,
+      "image": "img/bf3fd240cb8813c7.webp",
+      "variants": []
+    },
+    {
+      "id": "x7dmhhth",
+      "categoryId": "xmifbhq1",
+      "name": "شاورما لورينا عربي بافرن",
+      "description": "",
+      "price": 17,
+      "image": "img/16b377e630cf0d08.webp",
+      "variants": []
+    },
+    {
+      "id": "xscfp8hi",
+      "categoryId": "xmifbhq1",
+      "name": "سكندر باشا بالفرن",
+      "description": "",
+      "price": 17,
+      "image": "img/7c3b7dc38ace1688.webp",
+      "variants": []
+    },
+    {
+      "id": "xp5c94i7",
+      "categoryId": "xmifbhq1",
+      "name": "عائلي شاورما بالفرن",
+      "description": "",
+      "price": 65,
+      "image": "img/18cc246fc5c9b9c7.webp",
+      "variants": []
+    },
+    {
+      "id": "x7l9nho2",
+      "categoryId": "xmifbhq1",
+      "name": "تشكن فرايز  شاورما (احجام)",
+      "description": "",
+      "price": 0,
+      "image": "img/1992aef9ae79f179.webp",
+      "variants": []
+    },
+    {
+      "id": "x6fzbmdv",
+      "categoryId": "xmifbhq1",
+      "name": "شاورما باشكا بالفرن",
+      "description": "",
+      "price": 22,
+      "image": "img/09bddb3e287a0bbc.webp",
+      "variants": []
+    },
+    {
+      "id": "xuxzfqft",
+      "categoryId": "xmifbhq1",
+      "name": "فتة شاورما",
+      "description": "",
+      "price": 17,
+      "image": "img/afea57becc2b7858.webp",
+      "variants": []
+    },
+    {
+      "id": "xbjetam5",
+      "categoryId": "xmifbhq1",
+      "name": "شاورما عربي عائلي",
+      "description": "",
+      "price": 40,
+      "image": "img/56011e5afef7130c.webp",
+      "variants": []
+    },
+    {
+      "id": "xhinby3c",
+      "categoryId": "xmifbhq1",
+      "name": "شاورما عربي ",
+      "description": "",
+      "price": 15,
+      "image": "img/fdd4c4d1bc61568d.webp",
+      "variants": []
+    },
+    {
+      "id": "xkaufrbd",
+      "categoryId": "xmifbhq1",
+      "name": "شاورما عربي دبل",
+      "description": "",
+      "price": 20,
+      "image": "img/190617a856b62a23.webp",
+      "variants": []
+    },
+    {
+      "id": "xn9rrmwr",
+      "categoryId": "xmifbhq1",
+      "name": "بريوش شاورما بالفرن عربي",
+      "description": "",
+      "price": 17,
+      "image": "img/400953003d34e3c3.webp",
+      "variants": []
+    },
+    {
+      "id": "xe17lmwf",
+      "categoryId": "xmifbhq1",
+      "name": "بريوش شاورما بالفرن عربي",
+      "description": "",
+      "price": 17,
+      "image": "img/ee459aca0d54cb5e.webp",
+      "variants": []
+    },
+    {
+      "id": "xgxkcwql",
+      "categoryId": "xmifbhq1",
+      "name": "برجر دجاج",
+      "description": "",
+      "price": 12,
+      "image": "img/ea640e6ba18235dc.webp",
+      "variants": [
+        {
+          "id": "x8ssz809",
+          "name": "دبل",
+          "price": 12
+        }
+      ]
+    },
+    {
+      "id": "x82zciox",
+      "categoryId": "xmifbhq1",
+      "name": "برجر لحم",
+      "description": "",
+      "price": 18,
+      "image": "img/1ca379aa3723e9c6.webp",
+      "variants": []
+    },
+    {
+      "id": "xpr6uhhc",
+      "categoryId": "xmifbhq1",
+      "name": "برجر لحم اسماش",
+      "description": "",
+      "price": 24,
+      "image": "img/aec24731a950321d.webp",
+      "variants": []
+    },
+    {
+      "id": "xkrw3mcr",
+      "categoryId": "xmifbhq1",
+      "name": "برجر كسدية دجاج",
+      "description": "",
+      "price": 14,
+      "image": "img/b135675cc4fcf26b.webp",
+      "variants": []
+    },
+    {
+      "id": "xryrurjp",
+      "categoryId": "xmifbhq1",
+      "name": "وجبة",
+      "description": "",
+      "price": 6,
+      "image": "img/65f66b92490f12c2.webp",
+      "variants": []
+    },
+    {
+      "id": "x56u89ix",
+      "categoryId": "x3pls8hy",
+      "name": "بيتزا دجاج صغيرة",
+      "description": "",
+      "price": 17,
+      "image": "img/4ed78b9b1beebcc6.webp",
+      "variants": [
+        {
+          "id": "xqwrtm2l",
+          "name": "وسط",
+          "price": 17
+        },
+        {
+          "id": "xbf13dnb",
+          "name": "كبير",
+          "price": 24
+        }
+      ]
+    },
+    {
+      "id": "x5pnrqwo",
+      "categoryId": "x3pls8hy",
+      "name": "بيتزا خضار صغير",
+      "description": "",
+      "price": 14,
+      "image": "img/bf01434346cc7bd2.webp",
+      "variants": [
+        {
+          "id": "xx0zgc4x",
+          "name": "وسط",
+          "price": 14
+        },
+        {
+          "id": "x5eyj1uq",
+          "name": "كبير",
+          "price": 20
+        }
+      ]
+    },
+    {
+      "id": "xfdwj2dd",
+      "categoryId": "x3pls8hy",
+      "name": "بيتزا لحم وسط",
+      "description": "",
+      "price": 30,
+      "image": "img/c1f32d80176dfb9d.webp",
+      "variants": [
+        {
+          "id": "xnc747l0",
+          "name": "كبير",
+          "price": 30
+        }
+      ]
+    },
+    {
+      "id": "xf8zm5ja",
+      "categoryId": "x3pls8hy",
+      "name": "بيتزا عش البلبل صغير",
+      "description": "",
+      "price": 20,
+      "image": "img/cefc22a65ecbf751.webp",
+      "variants": [
+        {
+          "id": "x6qnwiok",
+          "name": "كبير",
+          "price": 20
+        }
+      ]
+    },
+    {
+      "id": "xelgyp13",
+      "categoryId": "xm0lnadw",
+      "name": "مسقعة وسط",
+      "description": "",
+      "price": 10,
+      "image": "img/1b7cb892a70dab3f.webp",
+      "variants": [
+        {
+          "id": "xdrrrts2",
+          "name": "كبير",
+          "price": 10
+        }
+      ]
+    },
+    {
+      "id": "xz072osi",
+      "categoryId": "xm0lnadw",
+      "name": "محشي كوسة",
+      "description": "",
+      "price": 20,
+      "image": "img/4b219047cb42b13a.webp",
+      "variants": []
+    },
+    {
+      "id": "xt5jtikg",
+      "categoryId": "xm0lnadw",
+      "name": "كبة لبنية",
+      "description": "",
+      "price": 20,
+      "image": "img/12b391082205ba51.webp",
+      "variants": []
+    },
+    {
+      "id": "xn056z2k",
+      "categoryId": "xqjcl6sq",
+      "name": "بان كيك - 15 قطعة ",
+      "description": "",
+      "price": 20,
+      "image": "img/a8095e9b4f7873e5.webp",
+      "variants": [
+        {
+          "id": "xo3beb05",
+          "name": "20 قطعة",
+          "price": 20
+        },
+        {
+          "id": "xczox8l0",
+          "name": "25 قطعة",
+          "price": 25
+        },
+        {
+          "id": "xt85a0ui",
+          "name": "30 قطعة",
+          "price": 30
+        }
+      ]
+    },
+    {
+      "id": "xgbktg86",
+      "categoryId": "xqjcl6sq",
+      "name": "كريب 15 قطعة",
+      "description": "",
+      "price": 20,
+      "image": "img/a06f787f279a5f83.webp",
+      "variants": [
+        {
+          "id": "x959wfkt",
+          "name": "20 قطعة",
+          "price": 20
+        },
+        {
+          "id": "xfpkg5ia",
+          "name": "25 قطعة",
+          "price": 25
+        },
+        {
+          "id": "xticmq11",
+          "name": "30 قطعة",
+          "price": 30
+        }
+      ]
+    },
+    {
+      "id": "xm91r78l",
+      "categoryId": "xqjcl6sq",
+      "name": "وافل 15 قطعة ",
+      "description": "",
+      "price": 20,
+      "image": "img/0ecdaa881beee90f.webp",
+      "variants": [
+        {
+          "id": "x9cs6rl7",
+          "name": "20 قطعة",
+          "price": 20
+        },
+        {
+          "id": "x76ndl4u",
+          "name": "25 قطعة",
+          "price": 25
+        },
+        {
+          "id": "xchlrgtu",
+          "name": "30 قطعة",
+          "price": 30
+        }
+      ]
+    },
+    {
+      "id": "xnrjrk8p",
+      "categoryId": "xqjcl6sq",
+      "name": "قهوة عربية",
+      "description": "",
+      "price": 15,
+      "image": "img/0aad248e8d619856.webp",
+      "variants": []
+    },
+    {
+      "id": "xq2sfo9g",
+      "categoryId": "xqjcl6sq",
+      "name": "قهوة تركية",
+      "description": "",
+      "price": 5,
+      "image": "img/9746eec58acfc3d1.webp",
+      "variants": []
+    },
+    {
+      "id": "xl6m13tj",
+      "categoryId": "x5qm6q05",
+      "name": "حبة دجاج على الفحم مع الارز",
+      "description": "",
+      "price": 42,
+      "image": "img/85fc794f4ed6a990.webp",
+      "variants": []
+    },
+    {
+      "id": "xy5d7vaf",
+      "categoryId": "x5qm6q05",
+      "name": "حبة دجاج على الفحم سادة ",
+      "description": "",
+      "price": 34,
+      "image": "img/37e921701c1e5d30.webp",
+      "variants": []
+    },
+    {
+      "id": "x8409hvq",
+      "categoryId": "x5qm6q05",
+      "name": "نص حبة على الفحم سادة",
+      "description": "",
+      "price": 17,
+      "image": "img/039bef12d604e634.webp",
+      "variants": []
+    },
+    {
+      "id": "xzsenr1s",
+      "categoryId": "x5qm6q05",
+      "name": "نص حبة على الفحم مع الرز ",
+      "description": "",
+      "price": 21,
+      "image": "img/74cf0da5b780fcc7.webp",
+      "variants": []
+    },
+    {
+      "id": "xg7x42a3",
+      "categoryId": "x5qm6q05",
+      "name": "نفر رز سادة ",
+      "description": "",
+      "price": 7,
+      "image": "img/62c187a47ff6de8b.webp",
+      "variants": []
+    },
+    {
+      "id": "xeitlcgh",
+      "categoryId": "xwurdah9",
+      "name": "مقبلات وسط",
+      "description": "",
+      "price": 20,
+      "image": "img/379e6a5b536dd17a.webp",
+      "variants": [
+        {
+          "id": "xnxoglxu",
+          "name": "كبير",
+          "price": 20
+        }
+      ]
+    },
+    {
+      "id": "xxnlu23t",
+      "categoryId": "xwurdah9",
+      "name": "حمص وسط",
+      "description": "",
+      "price": 10,
+      "image": "img/6e3c5f9d1d543db7.webp",
+      "variants": [
+        {
+          "id": "xo6lkbpa",
+          "name": "كبير",
+          "price": 10
+        }
+      ]
+    },
+    {
+      "id": "xtvvj527",
+      "categoryId": "xwurdah9",
+      "name": "تبولة وسط",
+      "description": "",
+      "price": 10,
+      "image": "img/29b8cefc006d876a.webp",
+      "variants": [
+        {
+          "id": "xybrssuu",
+          "name": "كبير",
+          "price": 10
+        }
+      ]
+    },
+    {
+      "id": "xn4ed6ik",
+      "categoryId": "xwurdah9",
+      "name": "متبل وسط",
+      "description": "",
+      "price": 10,
+      "image": "img/1f043da24a127c11.webp",
+      "variants": [
+        {
+          "id": "xqw7mrgg",
+          "name": "كبير",
+          "price": 10
+        }
+      ]
+    },
+    {
+      "id": "xwueqe3l",
+      "categoryId": "xwurdah9",
+      "name": "باباعنوج وسط",
+      "description": "",
+      "price": 10,
+      "image": "img/0858238d4d8298f8.webp",
+      "variants": [
+        {
+          "id": "xnypdplf",
+          "name": "كبير",
+          "price": 10
+        }
+      ]
+    },
+    {
+      "id": "xyuwoefy",
+      "categoryId": "xwurdah9",
+      "name": "سلكة روسية وسط",
+      "description": "",
+      "price": 10,
+      "image": "img/b8e286b6e634fea9.webp",
+      "variants": [
+        {
+          "id": "xvy3poe0",
+          "name": "كبير",
+          "price": 10
+        }
+      ]
+    },
+    {
+      "id": "xsttr4iz",
+      "categoryId": "xwurdah9",
+      "name": "سلطة خضراء وسط",
+      "description": "",
+      "price": 10,
+      "image": "img/c5b8193f8b7bec8d.webp",
+      "variants": [
+        {
+          "id": "xlwutloi",
+          "name": "كبير",
+          "price": 10
+        }
+      ]
+    },
+    {
+      "id": "xb6xqub8",
+      "categoryId": "xwurdah9",
+      "name": "حمص شمندر وسط",
+      "description": "",
+      "price": 10,
+      "image": "img/ee0bd18cfd1412c6.webp",
+      "variants": [
+        {
+          "id": "xa22zni8",
+          "name": "كبير",
+          "price": 10
+        }
+      ]
+    },
+    {
+      "id": "x4cdcqwz",
+      "categoryId": "xwurdah9",
+      "name": "ورق عنب ",
+      "description": "",
+      "price": 20,
+      "image": "img/8c1e7c2934a3857b.webp",
+      "variants": [
+        {
+          "id": "xn10olhw",
+          "name": "كبير",
+          "price": 20
+        }
+      ]
+    },
+    {
+      "id": "x66a77ok",
+      "categoryId": "xwurdah9",
+      "name": "محمره",
+      "description": "",
+      "price": 7,
+      "image": "img/23b03f343acf3f6b.webp",
+      "variants": []
+    },
+    {
+      "id": "xiiwlxjr",
+      "categoryId": "xwurdah9",
+      "name": "مشكل مقبلات",
+      "description": "",
+      "price": 15,
+      "image": "img/296274c2092dbe93.webp",
+      "variants": []
+    },
+    {
+      "id": "xsw874wl",
+      "categoryId": "xwurdah9",
+      "name": "فتوش",
+      "description": "",
+      "price": 7,
+      "image": "img/d08c6647ccf8bf92.webp",
+      "variants": []
+    },
+    {
+      "id": "xsy2i7tv",
+      "categoryId": "xwurdah9",
+      "name": "كبه مقليية",
+      "description": "",
+      "price": 3,
+      "image": "img/241aa7e53f6c650f.webp",
+      "variants": []
+    },
+    {
+      "id": "x3ccwdyw",
+      "categoryId": "xwurdah9",
+      "name": "سلكة يونانية",
+      "description": "",
+      "price": 10,
+      "image": "img/7b6b0d6fc40ac6a4.webp",
+      "variants": []
+    },
+    {
+      "id": "x966b9zv",
+      "categoryId": "xwurdah9",
+      "name": "نان شوذ",
+      "description": "",
+      "price": 12,
+      "image": "img/285d17a83abe5700.webp",
+      "variants": []
+    },
+    {
+      "id": "xvnshu4d",
+      "categoryId": "xvnk3lqj",
+      "name": "حمضيات",
+      "description": "",
+      "price": 3,
+      "image": "img/8409289d0c3bbf21.webp",
+      "variants": []
+    },
+    {
+      "id": "xd4lyq0x",
+      "categoryId": "xvnk3lqj",
+      "name": "ميرندا برتقال",
+      "description": "",
+      "price": 3,
+      "image": "img/48e839a649cc213b.webp",
+      "variants": []
+    },
+    {
+      "id": "xf2g9qsh",
+      "categoryId": "xvnk3lqj",
+      "name": "ميرندا تفاح",
+      "description": "",
+      "price": 3,
+      "image": "img/e6270f78b5ad563b.webp",
+      "variants": []
+    },
+    {
+      "id": "xhzgngsm",
+      "categoryId": "xvnk3lqj",
+      "name": "ببسي دايت",
+      "description": "",
+      "price": 3,
+      "image": "img/4115b3471b9194c2.webp",
+      "variants": []
+    },
+    {
+      "id": "xy6808w4",
+      "categoryId": "xvnk3lqj",
+      "name": "ببسي",
+      "description": "",
+      "price": 3,
+      "image": "img/99af32f7780d04c4.webp",
+      "variants": []
+    },
+    {
+      "id": "x87yx9bk",
+      "categoryId": "xvnk3lqj",
+      "name": "ببسي زيرو",
+      "description": "",
+      "price": 3,
+      "image": "img/907e205e2b33ebfd.webp",
+      "variants": []
+    },
+    {
+      "id": "x7uho1z7",
+      "categoryId": "xvnk3lqj",
+      "name": "ديو",
+      "description": "",
+      "price": 3,
+      "image": "img/b3937f1b64a2e7e0.webp",
+      "variants": []
+    },
+    {
+      "id": "x9so8lro",
+      "categoryId": "xvnk3lqj",
+      "name": "ماء",
+      "description": "",
+      "price": 0.5,
+      "image": "img/d19a04801eb4a5a1.webp",
+      "variants": []
+    },
+    {
+      "id": "xwkiklnr",
+      "categoryId": "xps7y90u",
+      "name": "افو كادوا - كبير",
+      "description": "",
+      "price": 12,
+      "image": "img/f98eb943fd8bd334.webp",
+      "variants": []
+    },
+    {
+      "id": "xwojc8b0",
+      "categoryId": "xps7y90u",
+      "name": "اصفهاني - وسط",
+      "description": "",
+      "price": 12,
+      "image": "img/6daf8bb454acc042.webp",
+      "variants": [
+        {
+          "id": "xc4qvpms",
+          "name": "كبير",
+          "price": 12
+        }
+      ]
+    },
+    {
+      "id": "xhvix7e9",
+      "categoryId": "xps7y90u",
+      "name": "برتقال - وسط",
+      "description": "",
+      "price": 12,
+      "image": "img/d89d9f5dd090e0ee.webp",
+      "variants": [
+        {
+          "id": "xkhtwfxa",
+          "name": "كبير",
+          "price": 12
+        }
+      ]
+    },
+    {
+      "id": "xt97yxvn",
+      "categoryId": "xps7y90u",
+      "name": "عصير جي - وسط",
+      "description": "",
+      "price": 12,
+      "image": "img/5e0a5a1f9850c985.webp",
+      "variants": [
+        {
+          "id": "xy1s1yrq",
+          "name": "كبير",
+          "price": 12
+        }
+      ]
+    },
+    {
+      "id": "xzi8uqwi",
+      "categoryId": "xps7y90u",
+      "name": "كوكتيل",
+      "description": "",
+      "price": 12,
+      "image": "img/4f5d0ef698b80ea4.webp",
+      "variants": [
+        {
+          "id": "xgs70oe0",
+          "name": "كبير",
+          "price": 12
+        }
+      ]
+    },
+    {
+      "id": "xyn0ds87",
+      "categoryId": "xps7y90u",
+      "name": "عوار القلب - وسط",
+      "description": "",
+      "price": 12,
+      "image": "img/213d57da9aff1dc5.webp",
+      "variants": [
+        {
+          "id": "xecbntaz",
+          "name": "كبير",
+          "price": 12
+        }
+      ]
+    },
+    {
+      "id": "xgwo0vx6",
+      "categoryId": "xps7y90u",
+      "name": "عرايسي وسط",
+      "description": "",
+      "price": 12,
+      "image": "img/a4b820e678ebe505.webp",
+      "variants": []
+    },
+    {
+      "id": "x37vhpv4",
+      "categoryId": "xps7y90u",
+      "name": "ليلة الخميس ",
+      "description": "",
+      "price": 14,
+      "image": "img/cca0596e34bef7b0.webp",
+      "variants": []
+    },
+    {
+      "id": "xa9o9td3",
+      "categoryId": "xps7y90u",
+      "name": "كوكتيل كوريتي وسط",
+      "description": "",
+      "price": 12,
+      "image": "img/c7a858d41b4a8554.webp",
+      "variants": [
+        {
+          "id": "xeykr9x2",
+          "name": "كبير",
+          "price": 12
+        }
+      ]
+    },
+    {
+      "id": "xydhmdjs",
+      "categoryId": "xps7y90u",
+      "name": "عصير دايت وسط",
+      "description": "",
+      "price": 12,
+      "image": "img/6502a104bf202057.webp",
+      "variants": [
+        {
+          "id": "xwtdafdb",
+          "name": "كبير",
+          "price": 12
+        }
+      ]
+    },
+    {
+      "id": "xd81w2m1",
+      "categoryId": "xps7y90u",
+      "name": "ليركس وسط",
+      "description": "",
+      "price": 12,
+      "image": "img/1e29d7af4b6d3830.webp",
+      "variants": [
+        {
+          "id": "x9chwcoo",
+          "name": "كبير",
+          "price": 12
+        }
+      ]
+    },
+    {
+      "id": "xtnm7rn6",
+      "categoryId": "xps7y90u",
+      "name": "عصير طبقات وسط",
+      "description": "",
+      "price": 12,
+      "image": "img/f3550425906b438c.webp",
+      "variants": [
+        {
+          "id": "xjz60l0p",
+          "name": "كبير",
+          "price": 12
+        }
+      ]
+    },
+    {
+      "id": "xql4yc6s",
+      "categoryId": "xps7y90u",
+      "name": "امريكانا وسط",
+      "description": "",
+      "price": 12,
+      "image": "img/e6b3ff1768ff5894.webp",
+      "variants": [
+        {
+          "id": "xhhbdgxx",
+          "name": "كبير",
+          "price": 12
+        }
+      ]
+    },
+    {
+      "id": "x34pf8j2",
+      "categoryId": "xps7y90u",
+      "name": "موهيتو ازرف وسط",
+      "description": "",
+      "price": 12,
+      "image": "img/41239866f90f7341.webp",
+      "variants": [
+        {
+          "id": "xtk1fpzw",
+          "name": "كبير",
+          "price": 12
+        }
+      ]
+    },
+    {
+      "id": "xa1tq6cc",
+      "categoryId": "xps7y90u",
+      "name": "موهيتو احمر",
+      "description": "",
+      "price": 12,
+      "image": "img/050c5fff266df575.webp",
+      "variants": [
+        {
+          "id": "xjdo7vi9",
+          "name": "كبير",
+          "price": 12
+        }
+      ]
+    },
+    {
+      "id": "xsv3q77c",
+      "categoryId": "xps7y90u",
+      "name": "عصير فراولة وسط",
+      "description": "",
+      "price": 12,
+      "image": "img/43a3a843cf8c8785.webp",
+      "variants": [
+        {
+          "id": "xeu4wnvj",
+          "name": "كبير",
+          "price": 12
+        }
+      ]
+    },
+    {
+      "id": "x6kd4a1h",
+      "categoryId": "xps7y90u",
+      "name": "عصير رمان وسط ",
+      "description": "",
+      "price": 12,
+      "image": "img/4b62ec5d6d354119.webp",
+      "variants": [
+        {
+          "id": "x8sjasu7",
+          "name": "كبير",
+          "price": 12
+        }
+      ]
+    },
+    {
+      "id": "xo9b8kya",
+      "categoryId": "xps7y90u",
+      "name": "عصير مانجو ساده",
+      "description": "",
+      "price": 12,
+      "image": "img/66f3afec1a4b3f84.webp",
+      "variants": [
+        {
+          "id": "xwpcyufv",
+          "name": "كبير",
+          "price": 12
+        }
+      ]
+    },
+    {
+      "id": "x4co88n7",
+      "categoryId": "xps7y90u",
+      "name": "فراولة بالحليب وسط",
+      "description": "",
+      "price": 12,
+      "image": "img/26fd609b0bb128c9.webp",
+      "variants": [
+        {
+          "id": "xwktk8vl",
+          "name": "كبير",
+          "price": 12
+        }
+      ]
+    },
+    {
+      "id": "xwgvv2ac",
+      "categoryId": "xps7y90u",
+      "name": "مانجو بالحليب وسط",
+      "description": "",
+      "price": 12,
+      "image": "img/ff2754f0e2b84566.webp",
+      "variants": [
+        {
+          "id": "xi2ho3pf",
+          "name": "كبير",
+          "price": 12
+        }
+      ]
+    },
+    {
+      "id": "x8obefqa",
+      "categoryId": "xps7y90u",
+      "name": "عصير موز بالحليب وسط",
+      "description": "",
+      "price": 12,
+      "image": "img/0fd516e8791afd5c.webp",
+      "variants": [
+        {
+          "id": "xey0ducg",
+          "name": "كبير",
+          "price": 12
+        }
+      ]
+    },
+    {
+      "id": "xrf5mwfk",
+      "categoryId": "xps7y90u",
+      "name": "عصير ليمون نعناع",
+      "description": "",
+      "price": 12,
+      "image": "img/3174b55a3de8cb1c.webp",
+      "variants": [
+        {
+          "id": "xrc1o3op",
+          "name": "كبير",
+          "price": 12
+        }
+      ]
+    },
+    {
+      "id": "xr1jxhvo",
+      "categoryId": "xps7y90u",
+      "name": "عصيربرتقال  خلاط",
+      "description": "",
+      "price": 12,
+      "image": "img/a9a2f361ad2085c3.webp",
+      "variants": [
+        {
+          "id": "xiv00vip",
+          "name": "كبير",
+          "price": 12
+        }
+      ]
+    },
+    {
+      "id": "xnsfr58a",
+      "categoryId": "xps7y90u",
+      "name": "عصير شمام وسط",
+      "description": "",
+      "price": 12,
+      "image": "img/94c90c084cd7128f.webp",
+      "variants": [
+        {
+          "id": "xbytzej3",
+          "name": "كبير",
+          "price": 12
+        }
+      ]
+    },
+    {
+      "id": "x2f7drpo",
+      "categoryId": "xps7y90u",
+      "name": "عصير جوافة وسط",
+      "description": "",
+      "price": 12,
+      "image": "img/977f6b0beee080a3.webp",
+      "variants": [
+        {
+          "id": "xin193wg",
+          "name": "كبير",
+          "price": 12
+        }
+      ]
+    },
+    {
+      "id": "xy9okw7n",
+      "categoryId": "xps7y90u",
+      "name": "افكادو موز وسط",
+      "description": "",
+      "price": 12,
+      "image": "img/b66164bd198704b0.webp",
+      "variants": [
+        {
+          "id": "x4htva64",
+          "name": "كبير",
+          "price": 12
+        }
+      ]
+    },
+    {
+      "id": "x8p7o8m1",
+      "categoryId": "xps7y90u",
+      "name": "افوكادوا فراولة وسط",
+      "description": "",
+      "price": 12,
+      "image": "img/a5a890045f5403d9.webp",
+      "variants": [
+        {
+          "id": "xym1u9a9",
+          "name": "كبير",
+          "price": 12
+        }
+      ]
+    },
+    {
+      "id": "xqz3qcax",
+      "categoryId": "xps7y90u",
+      "name": "افوكادوا مانجو وسط",
+      "description": "",
+      "price": 12,
+      "image": "img/a4170cf8fa7302a6.webp",
+      "variants": [
+        {
+          "id": "xfuz8vz0",
+          "name": "كبير",
+          "price": 12
+        }
+      ]
+    },
+    {
+      "id": "xjgvm7zo",
+      "categoryId": "xps7y90u",
+      "name": "افوكادوا حليب وسط",
+      "description": "",
+      "price": 12,
+      "image": "img/1843d083fb72f199.webp",
+      "variants": [
+        {
+          "id": "xpiu232z",
+          "name": "كبير",
+          "price": 12
+        }
+      ]
+    },
+    {
+      "id": "xu7d3bbs",
+      "categoryId": "xps7y90u",
+      "name": "رمان شمندر وسط",
+      "description": "",
+      "price": 12,
+      "image": "img/ea8057a7d8e3f7c4.webp",
+      "variants": [
+        {
+          "id": "x4euyxss",
+          "name": "كبير",
+          "price": 12
+        }
+      ]
+    },
+    {
+      "id": "xv020q0u",
+      "categoryId": "xps7y90u",
+      "name": "برتقال شمندر",
+      "description": "",
+      "price": 12,
+      "image": "img/00c3114b057ddb87.webp",
+      "variants": [
+        {
+          "id": "xdlsl1ts",
+          "name": "كبير",
+          "price": 12
+        }
+      ]
+    },
+    {
+      "id": "x8yvq2hj",
+      "categoryId": "xps7y90u",
+      "name": "عصير جالون",
+      "description": "",
+      "price": 10,
+      "image": "img/ab5e43e3ecb81321.webp",
+      "variants": []
+    }
+  ]
+};
+
+  const s = RESTAURANT_DATA.settings;
+  const root = document.documentElement;
+  if (s.theme) {
+    root.style.setProperty('--luxury', s.theme.primary);
+    root.style.setProperty('--luxury-hover', s.theme.primaryHover);
+    root.style.setProperty('--luxury-light', s.theme.light);
+    root.style.setProperty('--luxury-deep', s.theme.deep);
+  }
+
+  document.title = `${s.name} | المنيو الإلكتروني`;
+  document.getElementById('brandName').textContent = s.name;
+  document.getElementById('brandSubtitle').textContent = s.subtitle || '';
+  document.getElementById('heroEyebrow').textContent = s.eyebrow || '';
+  document.getElementById('heroTitle').textContent = s.heroTitle || s.name;
+  document.getElementById('heroDescription').textContent = s.description || '';
+
+  function escapeHtml(str) {
+    const d = document.createElement('div');
+    d.textContent = str == null ? '' : String(str);
+    return d.innerHTML;
+  }
+
+  function formatPrice(n) {
+    return `${Number(n || 0).toLocaleString('ar-SA', { maximumFractionDigits: 2 })} ${s.currency || 'ر.س'}`;
+  }
+
+  const logoWrap = document.getElementById('brandLogoWrap');
+  logoWrap.innerHTML = s.logo
+    ? `<img src="${s.logo}" alt="شعار ${escapeHtml(s.name)}">`
+    : `<svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="48" height="48" rx="14" fill="${s.theme?.primary || '#00343a'}"/><text x="50%" y="54%" text-anchor="middle" dominant-baseline="middle" fill="#FFFFFF" font-size="20" font-weight="800" font-family="Arial">${escapeHtml([...s.name][0] || "")}</text></svg>`;
+
+  const bannerContainer = document.getElementById('bannerSlidesContainer');
+  const dotsContainer = document.getElementById('bannerDotsContainer');
+  const banners = s.sliderImages || [];
+  let currentBannerIndex = 0;
+  let bannerTimer = null;
+
+  if (banners.length > 0) {
+    bannerContainer.innerHTML = banners.map((src, i) => `
+      <div class="banner-slide ${i === 0 ? 'active' : ''}">
+        <img src="${src}" alt="صورة عرض ${i + 1}" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,<svg xmlns=\\'http://www.w3.org/2000/svg\\' width=\\'820\\' height=\\'312\\'><rect width=\\'100%\\' height=\\'100%\\' fill=\\'${encodeURIComponent(s.theme?.primary || '#00343a')}\\'/><text x=\\'50%\\' y=\\'50%\\' fill=\\'%23ffffff\\' font-size=\\'26\\' font-family=\\'sans-serif\\' text-anchor=\\'middle\\' dominant-baseline=\\'middle\\'>${encodeURIComponent(s.name)} - صورة ${i + 1}</text></svg>'">
+      </div>
+    `).join('');
+
+    dotsContainer.innerHTML = banners.map((_, i) => `<span class="banner-dot ${i === 0 ? 'active' : ''}" data-idx="${i}"></span>`).join('');
+
+    const slides = bannerContainer.querySelectorAll('.banner-slide');
+    const dots = dotsContainer.querySelectorAll('.banner-dot');
+
+    function goToBanner(index) {
+      slides[currentBannerIndex].classList.remove('active');
+      dots[currentBannerIndex].classList.remove('active');
+      currentBannerIndex = (index + banners.length) % banners.length;
+      slides[currentBannerIndex].classList.add('active');
+      dots[currentBannerIndex].classList.add('active');
+    }
+
+    function startBannerAutoplay() {
+      if (bannerTimer) clearInterval(bannerTimer);
+      bannerTimer = setInterval(() => goToBanner(currentBannerIndex + 1), 4000);
+    }
+
+    document.getElementById('bannerNextBtn').addEventListener('click', () => { goToBanner(currentBannerIndex + 1); startBannerAutoplay(); });
+    document.getElementById('bannerPrevBtn').addEventListener('click', () => { goToBanner(currentBannerIndex - 1); startBannerAutoplay(); });
+    dots.forEach(dot => dot.addEventListener('click', e => { goToBanner(parseInt(e.target.dataset.idx, 10)); startBannerAutoplay(); }));
+
+    const sliderEl = document.getElementById('mainBannerSlider');
+    sliderEl.addEventListener('mouseenter', () => clearInterval(bannerTimer));
+    sliderEl.addEventListener('mouseleave', startBannerAutoplay);
+    startBannerAutoplay();
+  }
+
+  const navLinks = document.getElementById('navLinks');
+  const categoryStrip = document.getElementById('categoryStrip');
+  const menuStart = document.getElementById('menuStart');
+
+  let activeCat = RESTAURANT_DATA.categories[0]?.id;
+  const isList = s.layout === 'list';
+
+  categoryStrip.innerHTML = RESTAURANT_DATA.categories.map(c => `<button type="button" class="cat-pill" data-cat="${escapeHtml(c.id)}">${escapeHtml(c.name)}</button>`).join('');
+
+  function cardHtml(p) {
+    const vs = p.variants || [];
+    const sizes = vs.length ? `<div class="sizes">${vs.map((v, i) => `<button type="button" class="size-chip${i ? '' : ' active'}" data-size="${escapeHtml(v.id)}">${escapeHtml(v.name)}</button>`).join('')}</div>` : '';
+    const price = vs.length ? vs[0].price : p.price;
+    return `
+      <div class="card" data-pid="${escapeHtml(p.id)}">
+        <div class="thumb">
+          ${p.image
+            ? `<img src="${escapeHtml(p.image)}" alt="${escapeHtml(p.name)}" loading="lazy" onerror="this.remove()">`
+            : `<svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M4 11h16M5 11a7 7 0 0 1 14 0M3 14h18a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></svg>`}
+        </div>
+        <div class="body">
+          <h3>${escapeHtml(p.name)}</h3>
+          <div class="meta">${escapeHtml(p.description || '')}</div>
+          ${sizes}
+          <div class="card-foot">
+            <span class="price">${formatPrice(price)}</span>
+            <button type="button" class="add-cart-btn" data-add="${escapeHtml(p.id)}">＋ أضف للسلة</button>
+          </div>
+        </div>
+      </div>`;
+  }
+
+  function renderMenu() {
+    categoryStrip.querySelectorAll('.cat-pill').forEach(el => el.classList.toggle('active', el.dataset.cat === activeCat));
+    const cat = RESTAURANT_DATA.categories.find(c => c.id === activeCat);
+    if (!cat) { menuStart.innerHTML = ''; return; }
+    const items = RESTAURANT_DATA.products.filter(p => p.categoryId === cat.id);
+    menuStart.innerHTML = `
+      <section class="menu-section" id="cat-${escapeHtml(cat.id)}">
+        <div class="wrap">
+          <div class="section-head"><div class="eyebrow">قسم المنيو</div><h2>${escapeHtml(cat.name)}</h2></div>
+          <div class="grid3${isList ? ' is-list' : ''}">${items.map(cardHtml).join('')}</div>
+        </div>
+      </section>`;
+  }
+
+  categoryStrip.addEventListener('click', e => {
+    const pill = e.target.closest('[data-cat]');
+    if (!pill) return;
+    activeCat = pill.dataset.cat;
+    renderMenu();
+  });
+  renderMenu();
+
+  { const seen = new Set(); RESTAURANT_DATA.products.forEach(p => { [p.id, ...(p.variants || []).map(v => v.id)].forEach(id => { if (seen.has(id)) console.error('رقم مكرر:', id, p.name); seen.add(id); }); }); }
+
+  let cart = [];
+
+  function showToast(msg) {
+    const t = document.getElementById('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(showToast._timer);
+    showToast._timer = setTimeout(() => t.classList.remove('show'), 1800);
+  }
+
+  function getFee() {
+    const d = document.querySelector('input[name="fulfillment"]:checked')?.value === 'توصيل';
+    return d ? Number(s.deliveryFee) || 0 : 0;
+  }
+
+  function getCartStats() {
+    const count = cart.reduce((sum, item) => sum + item.qty, 0);
+    const total = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+    return { count, total };
+  }
+
+  function updateCartUI() {
+    const { count, total } = getCartStats();
+    document.getElementById('headerCartCount').textContent = count;
+    document.getElementById('floatCartCount').textContent = count;
+    document.getElementById('floatCartTotal').textContent = formatPrice(total);
+    const fee = getFee();
+    document.getElementById('cartTotalAmount').textContent = formatPrice(total + fee);
+    document.getElementById('cartTotalLabel').textContent = fee ? `مجموع الطلب (شامل توصيل ${formatPrice(fee)})` : 'مجموع الطلب';
+
+    document.getElementById('floatingCartBtn').classList.toggle('hidden', count === 0);
+
+    const box = document.getElementById('cartItemsContainer');
+    const checkoutForm = document.getElementById('checkoutForm');
+    const totalBox = document.getElementById('cartTotalBox');
+
+    if (cart.length === 0) {
+      box.innerHTML = `<div class="cart-empty">السلة فارغة حالياً. أضف أصنافك من المنيو للبدء بالطلب.</div>`;
+      checkoutForm.style.display = 'none';
+      totalBox.style.display = 'none';
+      return;
+    }
+
+    checkoutForm.style.display = 'flex';
+    totalBox.style.display = 'flex';
+    box.innerHTML = cart.map(item => `
+      <div class="cart-item">
+        <div>
+          <div class="cart-item-title">${escapeHtml(item.name)}</div>
+          <div class="cart-item-price">${formatPrice(item.price)} × ${item.qty} = ${formatPrice(item.price * item.qty)}</div>
+        </div>
+        <div class="qty-controls">
+          <button type="button" class="qty-btn" data-dec="${escapeHtml(item.id)}" aria-label="إنقاص">−</button>
+          <b>${item.qty}</b>
+          <button type="button" class="qty-btn" data-inc="${escapeHtml(item.id)}" aria-label="زيادة">+</button>
+          <button type="button" class="del-btn" data-del="${escapeHtml(item.id)}">حذف</button>
         </div>
       </div>
-      <div class="actions">
-        <button class="cancel" onclick="closeModal()">إلغاء</button>
-        <button class="send" onclick="sendOrder()">إرسال الطلب عبر واتساب</button>
-      </div>
-    </div>
-  </div>
+    `).join('');
+  }
 
-  <script>
-    /*
-    ============================================================
-                        MENU SYSTEM
-    ============================================================
-      01. بيانات الأقسام والأصناف
-      02. عرض الأقسام
-      03. عرض الأصناف
-      04. السلة
-      05. طريقة الاستلام / التوصيل
-      06. بيانات العميل
-      07. إرسال الطلب إلى واتساب
-    ============================================================
-    */
-
-    /* =========================================================
-       بيانات المنيو
-       ========================================================= */
-    const MENU_CATEGORIES = [
-      "المنسف",
-	 "المشاوي",
-      "السندويتشات",
-      "الشاورما",
-      "البيتزا",
-      "الإدامات",
-      "البان كيك",
-      "الغداء",
-      "المشروبات",
-      "المقبلات",
-      "العصائر",
-    ];
-
-    const DEFAULT_PRODUCTS = [
-	
-	 /* ==================================== قسم المنسف ======================================================================================== */
-	
-	[235, "نفر منسف لحم طازج ", 50, "المنسف", "man.jpeg"],
-
-	
-		  /* ==================================== قسم المشاوي ======================================================================================== */
-
-[1, "كيلو مشاوي مشكل", 138, "المشاوي", "001.jpg"],
-[14, "نص كيلو مشاوي مشكل ", 69, "المشاوي", "002.jpg"],
-[15, "ربع كيلو مشكل مشاوي", 40, "المشاوي", "003.jpg"],
-[17, "كيلو دجاج مشوي", 130, "المشاوي", "004.webp"],
-[18, "كيلو لحم ساده", 138, "المشاوي", "005.jpeg"],
-[19, "ربع كيلو مشاوي دجاج", 35, "المشاوي", "006.jpeg"],
-[20, "ربع كيلو مشاوي لحم", 40, "المشاوي", "0007.jpeg"],
-[21, "نفر كباب دجاج", 28, "المشاوي", "008.jpg"],
-[22, "نفر اوصال دجاج", 28, "المشاوي", "010.jpeg"],
-[23, "نفر اوصال لحم", 34, "المشاوي", "010.jpeg"],
-[26, "ربع مشاوي ريش", 40, "المشاوي", "013.jpeg"],
-[27, "ربع مشاوي طرب", 40, "المشاوي", "015.jpg"],
-[28, "نفر شيش طاووق", 28, "المشاوي", "015.jpg"],
-[29, "حبة كبه مشوية", 7, "المشاوي", "016.jpg"],
-[30, "سمك فيله مشوي على الفحم", 30, "المشاوي", "017.jpeg"],
-[31, "طاجن على الفحم بالجبنة", 35, "المشاوي", "j119.jpeg"],
-[32, "نص كيلو مشاوي بالمكسرات", 80, "المشاوي", "002.jpg"],
-[33, "ربع كيلو مشاوي بالمكسرات", 45, "المشاوي", "002.jpg"],
-[34, "طاجن اوصال لحم بالفرن", 40, "المشاوي", "012.jpeg"],
-[35, "حواوشي", 20, "المشاوي", "020.jpeg"],
-[36, "نفركباب لحم", 30, "المشاوي", "1114.jpg"],
-[37, "مكرونه بشميل", 10, "المشاوي", "021.webp"],
-[38, "ربع كيلو كباب دجاج", 35, "المشاوي", "0024.webp"],
-[39, "ربع كيلو اوصال دجاج", 35, "المشاوي", "1115.webp"],
-[40, "ربع كيلو كباب لحم", 40, "المشاوي", "0024.webp"],
-[41, "(3 سيخ)نفر مشكل لحم", 30, "المشاوي", "1116.webp"],
-[42, "نفر مكس دجاج", 28, "المشاوي", "1117.webp"],
-[43, "نفر مشكل كباب", 30, "المشاوي", "1118.webp"],
-[44, "نفر اوصال مكس", 30, "المشاوي", "1119.png"],
-[45, "ربع كباب مكس", 40, "المشاوي", "1116.webp"],
-[46, "ربع مكس اوصال", 40, "المشاوي", "sh1120.jpg"],
-[47, "كفته لحم فرن", 35, "المشاوي", "j38.jpeg"],
-[49, "نص كيلو دجاج", 69, "المشاوي", "sh1121.jpg"],
-[50, "طاجن اوصال دجاج", 35, "المشاوي", "1121.jpg"],
-[560, "كفة دجاج فرن", 30, "المشاوي", "j118.jpeg"],
-
-
-	  
-	  /* ==================================== قسم السندويتشات  ======================================================================================== */
-	  
-	 
-	  
-	  [51, "ساندويتش اوصال لحم", 15, "السندويتشات", "1.jpg"],
-	  [52, "ساندويتش كباب لحم", 15, "السندويتشات", "2.jpg"],
-	  [53, "ساندويتش كباب دجاج", 13, "السندويتشات", "3.jpg"],
-	  [54, "ساندويتش كباب اوصال دجاج", 13, "السندويتشات", "4.webp"],
-	  [55, "ساندويتش شيش طاووق", 15, "السندويتشات", "5.jpg"],
-	  [56, "دبل ساندويتش كباب لحم", 25, "السندويتشات", "6.jpg"],
-	  [57, "دبل ساندويتش اوصال لحم", 25, "السندويتشات", "7.webp"],
-	  
-	  
-	    /* ==================================== شاورما ======================================================================================== */
-	  
-      [58, "ساندويتش شاورما صغير", 7, "الشاورما", "8.webp"],
-      [59, "ساندويتش شاورما صاروخ", 10, "الشاورما", "10.webp"],
-      [60, "لوزين عربي - صغير", 19, "الشاورما", "8.jpg"],
-      [61, "لوزين عربي - وسط", 24, "الشاورما", "8.jpg"],
-      [62, "لوزين عربي - دبل", 30, "الشاورما", "8.jpg"],
-      [63, "اسكندر عربي بالفرن -صغير", 19, "الشاورما", "10.jpg"],
-      [64, "اسكندر عربي - وسط", 24, "الشاورما", "10.jpg"],
-      [65, "اسكندر عربي -دبل", 30, "الشاورما", "10.jpg"],
-      [66, "اسكندر عربي -عائلي", 75, "الشاورما", "10.jpg"],
-      [68, "قرموشه", 25, "الشاورما", "11.jpg"],
-      [69, "جامبو عربي", 17, "الشاورما", "12.jpg"],
-      [70, "كرسبي رول", 20, "الشاورما", "13.jpg"],
-      [71, "شكين فرايز", 20, "الشاورما", "14.webp"],
-      [72, "شاورما فرط", 20, "الشاورما", "15.jpg"],
-      [73, "بشكا إيطالي فرن", 24, "الشاورما", "16.jpg"],
-      [74, "برجر فرن شاورما", 17, "الشاورما", "17.jpg"],
-      [75, "برجر فرن شاورما دبل", 28, "الشاورما", "17.jpg"],
-      [76, "عايلي صاج", 40, "الشاورما", "18.jpg"],
-      [77, "كبه مقليه", 3, "الشاورما", "19.jpeg"],
-      [78, "بطاطا", 10, "الشاورما", "20.jpeg"],
-      [79, "بطاطا", 5, "الشاورما", "20.jpeg"],
-      [80, "بطاطا تشكن فرايز", 5, "الشاورما", "14.webp"],
-      [81, "صحن شاورما ", 5, "الشاورما", "21.jpg"],
-      [82, "شاورما لورينا عربي بالفرن",17, "الشاورما", "21.jpg"],
-      [83, "سكندر باشا بالفرن ",17, "الشاورما", "21.jpg"],
-      [84, "عائلي شاورما بالفرن",65, "الشاورما", "22.jpg"],
-      [841, "(ماقاسات)تشكن فرايز شاورما",0, "الشاورما", "23.jpg"],
-	  [85, "شاورما باشكا بالفرن",22, "الشاورما", "21.jpg"],
-      [86, "فتة الشاورما",17, "الشاورما", "25.jpg"],
-      [87, "شاورما عربى عائلي",40, "الشاورما", "22.jpg"],
-      [88, "شاورما  عربى",15, "الشاورما", "22.jpg"],
-      [89, "شاورما  عربى دبل",20, "الشاورما", "22.jpg"],
-      [90, "بريوش شاورما بالفرن العربي",17, "الشاورما", "8.jpg"],
-      [91, "بريوش شاورما بالفرن العربي",17, "الشاورما", "27.jpg"],
-      [92, "برجر دجاج",12, "الشاورما", "28.jpg"],
-      [93, "برجر دجاج دبل",12, "الشاورما", "28.jpg"],
-      [94, "برجر لحم",18, "الشاورما", "29.jpg"],
-      [95, "برجر لحم اسماش",24, "الشاورما", "30.jpg"],
-      [96, "برجر كسدية دجاج",14, "الشاورما", "31.jpg"],
-      [97, "وجبة",6, "الشاورما", "32.jpg"],
-	  
-	  
-	  
-	  
-	      /* ==================================== بيتزا ======================================================================================== */
-		  
-		  
-      [98, "بيتزا دجاج صغير", 14, "البيتزا", "33.jpg"],
-      [99, "بيتزا خضار صغير", 10, "البيتزا", "34.webp"],
-      [100, "بيتزا خضار وسط", 14, "البيتزا", "34.webp"],
-      [101, "بيتزا خضار كبير", 20, "البيتزا", "34.webp"],
-      [102, "بيتزا دجاج وسط", 17, "البيتزا", "33.jpg"],
-      [103, "بيتزا دجاج كبير", 24, "البيتزا", "33.jpg"],
-      [104, "بيتزا لحم وسط", 18, "البيتزا", "35.webp"],
-      [109, "بيتزا عش البلبل صغير", 10, "البيتزا", "38.webp"],
-      [110, "بيتزا عش البلبل كبير", 20, "البيتزا", "38.webp"],
-      [116, "بيتزا لحم كبير", 30, "البيتزا", "35.webp"],
-	  
-	  
-	  
-	  
-	   /* ==================================== المقبلات ======================================================================================== */
-	  
-	  
-	  
-      [117, "مقبلات وسط", 15, "المقبلات", "55.jpg"],
-      [118, "مقبلات كبير", 20, "المقبلات", "55.jpg"],
-      [119, "حمص وسط", 7, "المقبلات", "56.jpg"],
-      [119, "حمص كبير", 10, "المقبلات", "56.jpg"],
-      [120, "تبوله وسط", 7, "المقبلات", "57.jpg"],
-      [121, "تبوله كبير", 10, "المقبلات", "57.jpg"],
-      [122, "متبل وسط", 7, "المقبلات", "58.jpg"],
-      [123, "متبل كبير", 10, "المقبلات", "58.jpg"],
-      [124, "باباغنوج وسط", 7, "المقبلات", "60.jpg"],
-      [125, "باباغنوج كبير", 10, "المقبلات", "60.jpg"],
-      [126, "سلطه روسيه وسط", 7, "المقبلات", "61.jpg"],
-      [127, "سلطه روسيه كبير", 10, "المقبلات", "61.jpg"],
-      [128, "سلطه خضراء وسط", 7, "المقبلات", "62.jpg"],
-      [129, "سلطه خضراء كبير", 10, "المقبلات", "62.jpg"],
-      [130, "حمص شمندر وسط", 7, "المقبلات", "63.jpeg"],
-      [131, "حمص شمندر كبير", 10, "المقبلات", "63.jpeg"],
-      [132, "ورق عنب", 20, "المقبلات", "64.webp"],
-      [133, "ورق عنب", 10, "المقبلات", "64.webp"],
-      [134, "محمره", 7, "المقبلات", "65.jpeg"],
-      [135, "مشكل مقبلات", 15, "المقبلات", "70.jpg"],
-      [136, "فتوش", 7, "المقبلات", "67.jpeg"],
-      [136, "كبه مقلييه", 3, "المقبلات", "68.jpg"],
-      [137, "سلطه يونانيه", 10, "المقبلات", "69.jpg"],
-      [138, "نان شوذ", 12, "المقبلات", "1125.jpg"],
-	  
-	  
-	  
-	    /* ==================================== الغداء ======================================================================================== */
-		
-   
-      [140, "حبه دجاج على الفحم مع الارز", 42, "الغداء", "75.webp"],
-      [1140, "حبه دجاج على الفحم سادة", 34, "الغداء", "1123.webp"],
-    
-      [1642, "نص حبه على الفحم  سادة", 17, "الغداء", "77.webp"],
-      [142, "نص حبه على الفحم مع الرز", 21, "الغداء", "1124.jpg"],
-      [143, "نفر ارز ساده", 7, "الغداء", "78.webp"],
-
-	  
-	  
-	   
-	    /* ==================================== المشروبات البارده ======================================================================================== */
-		
-      [149, "حمضيات", 3, "المشروبات", "jc11.jpg"],
-      [150, "ميرندا برتقال", 3, "المشروبات", "jc13.jpg"],
-	  [105, "ميرندا تفاح", 3, "المشروبات", "jc12.webp"],
-	  [106, "ببسي دايت", 3, "المشروبات", "1127.webp"],
-	  [106, "ببسي ", 3, "المشروبات", "jc14.jpg"],
-	  [107, "ببسي زيرو", 3, "المشروبات", "1128.webp"],	
-	  [108, "ديو", 3, "المشروبات", "1129.webp"],
-      [115, "ماء", 0.50, "المشروبات", "jc10.png"],
-	  
-	  
-	  /* ==================================== العصائر ======================================================================================== */
-	  
-   
-	[152, "افوكادوا - كبير", 12, "العصائر", "j1.webp"],
-    [153, "اصفهاني - وسط", 10, "العصائر", "j2.webp"],
-    [154, "اصفهاني - كبير", 12, "العصائر", "j2.webp"],
-    [155, "برتقال كبس - وسط", 10, "العصائر", "j3.webp"],
-    [156, "برتقال كبس - كبير", 12, "العصائر", "j3.webp"],
-[157, "عصير جي - وسط", 10, "العصائر", "j4.webp"],
-[158, "عصير جي - كبير", 12, "العصائر", "j4.webp"],
-[159, "كوكتيل - وسط", 10, "العصائر", "j5.webp"],
-[160, "كوكتيل - كبير", 12, "العصائر", "j5.webp"],
-[161, "عوار القلب - وسط", 10, "العصائر", "j6.webp"],
-[162, "عوار القلب - كبير", 12, "العصائر", "j6.webp"],
-[163, "عرايسي - وسط", 14, "العصائر", "j7.webp"],
-[164, "ليله خميس", 14, "العصائر", "j9.webp"],
-[165, "كوكتيل كويتي - وسط", 10, "العصائر", "j8.jpg"],
-[166, "كوكتيل كويتي - كبير", 10, "العصائر", "j8.jpg"],
-[167, "عصير دايت - وسط", 10, "العصائر", "j10.webp"],
-[168, "عصير دايت - كبير", 12, "العصائر", "j10.webp"],
-[169, "ليركس - وسط", 10, "العصائر", "j13.avif"],
-[170, "ليركس - كبير", 12, "العصائر", "j13.avif"],
-[171, "عصير طبقات - وسط", 10, "العصائر", "j13.avif"],
-[172, "عصير طبقات - كبير", 12, "العصائر", "j12.jpg"],
-[173, "امريكانا - وسط", 10, "العصائر", "j14.webp"],
-[174, "امريكانا - كبير", 12, "العصائر", "j14.webp"],
-[175, "موهيتو ازرق - وسط", 10, "العصائر", "j15.webp"],
-[176, "موهيتو ازرق - كبير", 12, "العصائر", "j15.webp"],
-[177, "موهيتو احمر - وسط", 10, "العصائر", "j16.webp"],
-[178, "موهيتو احمر - كبير", 12, "العصائر", "j16.webp"],
-[179, "عصير فراوله - وسط", 10, "العصائر", "j17.webp"],
-[180, "عصير فراوله - كبير", 12, "العصائر", "j17.webp"],
-[181, "عصير رمان - وسط", 10, "العصائر", "j18.webp"],
-[182, "عصير رمان - كبير", 12, "العصائر", "j18.webp"],
-[183, "عصير مانجو ساده - وسط", 10, "العصائر", "j20.webp"],
-[184, "عصير مانجو ساده - كبير", 12, "العصائر", "j20.webp"],
-[185, "فروله بالحليب - وسط", 10, "العصائر", "j21.webp"],
-[186, "فروله بالحليب - كبير", 12, "العصائر", "j21.webp"],
-[187, "مانجو بالحليب - وسط", 10, "العصائر", "j22.jpg"],
-[188, "مانجو بالحليب - كبير", 12, "العصائر", "j22.jpg"],
-[189, "عصير موز بالحليب - وسط", 10, "العصائر", "j23.jpg"],
-[190, "عصير موز بالحليب - كبير", 12, "العصائر", "j23.jpg"],
-[191, "عصير برتقال خلاط - وسط", 10, "العصائر", "j24.jpg"],
-[192, "عصير برتقال خلاط - كبير", 12, "العصائر", "j24.jpg"],
-[193, "عصير ليمون نعناع - وسط", 10, "العصائر", "j25.webp"],
-[194, "عصير ليمون نعناع - كبير", 12, "العصائر", "j25.webp"],
-[195, "عصير شمام - وسط", 10, "العصائر", "j26.jpg"],
-[196, "عصير شمام - كبير", 12, "العصائر", "j26.jpg"],
-[197, "عصير جوافه - وسط", 10, "العصائر", "j27.jpg"],
-[198, "عصير جوافه - كبير", 12, "العصائر", "j27.jpg"],
-[199, "افكادو موز - وسط", 10, "العصائر", "j28.jpg"],
-[200, "افكادو موز - كبير", 12, "العصائر", "j28.jpg"],
-[201, "افكادو فروله - وسط", 10, "العصائر", "j30.webp"],
-[202, "افكادو فروله - كبير", 12, "العصائر", "j30.webp"],
-[203, "افكادو مانجو - وسط", 10, "العصائر", "j31.jpg"],
-[204, "افكادو مانجو - كبير", 12, "العصائر", "j31.jpg"],
-[205, "افكادو حليب - وسط", 10, "العصائر", "j32.jpg"],
-[206, "افكادو حليب - كبير", 12, "العصائر", "j32.jpg"],
-[207, "رمان شمندر - وسط", 10, "العصائر", "j18.webp"],
-[208, "رمان شمندر - كبير", 12, "العصائر", "j18.webp"],
-[209, "برتقال بالشمندر - وسط", 10, "العصائر", "j34.jpg"],
-[210, "افوكادوا - وسط", 10, "العصائر", "j35.jpg"],
-[211, "عصير جالون", 20, "العصائر", "j36.webp"],
-
-
-	  
-	  
-	    
-	  /* ==================================== الادامات ======================================================================================== */
-	  	  [213, "مسقعه - وسط", 7, "الإدامات", "44.jpeg"],
-[214, "مسقعه - كبير", 10, "الإدامات", "44.jpeg"],
-
-[217, "محشي كوسه", 20, "الإدامات", "47.jpeg"],
-[218, "كبه لبنيه", 20, "الإدامات", "48.jpeg"],
-
- /* ==================================== البان كيك ======================================================================================== */
-
-[221, "بان كيك - 15", 15, "البان كيك", "50.jpg"],
-[222, "بان كيك - 20", 20, "البان كيك", "50.jpg"],
-[223, "بان كيك - 25", 25, "البان كيك", "50.jpg"],
-[224, "بان كيك - 30", 30, "البان كيك", "50.jpg"],
-[225, "كريب - 15", 15, "البان كيك", "51.jpg"],
-[226, "كريب - 20", 20, "البان كيك", "51.jpg"],
-[227, "كريب - 25", 25, "البان كيك", "51.jpg"],
-[228, "كريب - 30", 30, "البان كيك", "51.jpg"],
-[229, "وافل - 15", 15, "البان كيك", "52.jpg"],
-[230, "وافل - 20", 20, "البان كيك", "52.jpg"],
-[231, "وافل - 25", 25, "البان كيك", "52.jpg"],
-[232, "وافل - 30", 30, "البان كيك", "52.jpg"],
-[233, "قهوه عربيه", 15, "البان كيك", "53.webp"],
-[234, "قهوه تركيه", 5, "البان كيك", "54.webp"],
-
-
- /* ==================================== البان كيك ======================================================================================== */
- 
- 
- 
-
-    ];
-
-    const STORAGE_PRODUCTS = "restaurantProducts";
-    const STORAGE_CATEGORIES = "restaurantCategories";
-
-    let products = JSON.parse(localStorage.getItem(STORAGE_PRODUCTS) || "null");
-    let categories = JSON.parse(localStorage.getItem(STORAGE_CATEGORIES) || "null");
-
-    if (!Array.isArray(products) || products.length === 0) {
-      products = DEFAULT_PRODUCTS;
+  document.addEventListener('click', e => {
+    const chip = e.target.closest('[data-size]');
+    if (chip) {
+      const card = chip.closest('.card');
+      const prod = RESTAURANT_DATA.products.find(p => p.id === card.dataset.pid);
+      card.querySelectorAll('.size-chip').forEach(c => c.classList.toggle('active', c === chip));
+      card.querySelector('.price').textContent = formatPrice(prod.variants.find(v => v.id === chip.dataset.size).price);
+      return;
     }
 
-    if (!Array.isArray(categories) || categories.length === 0) {
-      categories = [...MENU_CATEGORIES];
+    const addBtn = e.target.closest('[data-add]');
+    if (addBtn) {
+      const id = addBtn.dataset.add;
+      const prod = RESTAURANT_DATA.products.find(p => p.id === id);
+      if (!prod) return;
+      const vid = addBtn.closest('.card').querySelector('.size-chip.active')?.dataset.size;
+      const v = vid && (prod.variants || []).find(x => x.id === vid);
+      const key = v ? v.id : prod.id;
+      const label = v ? `${prod.name} (${v.name})` : prod.name;
+      const existing = cart.find(i => i.id === key);
+      if (existing) existing.qty += 1;
+      else cart.push({ id: key, name: label, price: Number(v ? v.price : prod.price) || 0, qty: 1 });
+      updateCartUI();
+      showToast(`تمت إضافة "${label}" إلى السلة`);
+      return;
     }
 
-    /* إعادة ضبط الأقسام القديمة حتى تظهر الأقسام المطلوبة */
-    categories = [...MENU_CATEGORIES];
-    localStorage.setItem(STORAGE_CATEGORIES, JSON.stringify(categories));
-
-    /* المشاوي هو القسم المحدد عند فتح الصفحة */
-    let activeCategory = "المشاوي";
-
-    /* رقم واتساب المطعم */
-    const RESTAURANT_WHATSAPP = "966572303810";
-
-    let cart = [];
-    let method = "pickup";
-
-    /* =========================================================
-       عرض الأصناف
-       ========================================================= */
-    function renderProducts(list = products) {
-      const container = document.getElementById("products");
-
-      container.innerHTML = list.map(product => `
-        <article class="card">
-          <button class="favorite">♡</button>
-          <img src="${product[4]}" alt="${product[1]}">
-          <div class="cardbody">
-            <h3>${product[1]}</h3>
-            <div class="cardrow">
-              <span class="price">${product[2]} ر.س</span>
-              <button class="add" onclick="add(${product[0]})">+</button>
-            </div>
-          </div>
-        </article>
-      `).join("");
+    const inc = e.target.closest('[data-inc]');
+    if (inc) {
+      const item = cart.find(i => i.id === inc.dataset.inc);
+      if (item) item.qty += 1;
+      updateCartUI();
+      return;
     }
 
-    /* =========================================================
-       عرض الأقسام
-       ========================================================= */
-    function renderCategories() {
-      const container = document.getElementById("categories");
-
-      container.innerHTML = categories.map(category => `
-        <button
-          class="cat ${category === activeCategory ? "active" : ""}"
-          onclick="selectCategory('${category}')"
-        >
-          ${category}
-        </button>
-      `).join("");
-    }
-
-    /* =========================================================
-       اختيار القسم
-       ========================================================= */
-    function selectCategory(category) {
-      activeCategory = category;
-      renderCategories();
-
-      const searchText = document.getElementById("search").value.trim();
-
-      const filteredProducts = products.filter(product => {
-        const sameCategory = product[3] === category;
-        const matchesSearch = searchText === "" || product[1].includes(searchText);
-        return sameCategory && matchesSearch;
-      });
-
-      renderProducts(filteredProducts);
-    }
-
-    /* =========================================================
-       السلة والطلبات
-       ========================================================= */
-    function add(id) {
-      let x = cart.find(a => a.id === id);
-      x ? x.q++ : cart.push({ id, q: 1 });
-      renderCart();
-    }
-
-    function remove(id) {
-      cart = cart.filter(x => x.id !== id);
-      renderCart();
-    }
-
-    function change(id, d) {
-      let x = cart.find(a => a.id === id);
-      if (x) {
-        x.q += d;
-        if (x.q <= 0) remove(id);
-        else renderCart();
+    const dec = e.target.closest('[data-dec]');
+    if (dec) {
+      const item = cart.find(i => i.id === dec.dataset.dec);
+      if (item) {
+        item.qty -= 1;
+        if (item.qty <= 0) cart = cart.filter(i => i.id !== item.id);
       }
+      updateCartUI();
+      return;
     }
 
-    function renderCart() {
-      let count = cart.reduce((s, x) => s + x.q, 0);
-      let sub = cart.reduce((s, x) => s + products.find(p => p[0] === x.id)[2] * x.q, 0);
-
-      document.getElementById("cartCount").textContent = count;
-      document.getElementById("cartTitleCount").textContent = "(" + count + ")";
-
-      document.getElementById("cartList").innerHTML = cart.length
-        ? cart.map(x => {
-            let p = products.find(p => p[0] === x.id);
-            return `
-              <div class="cart-item">
-                <img src="${p[4]}">
-                <div>
-                  <h4>${p[1]}</h4>
-                  <div class="price">${p[2]} ر.س</div>
-                  <div class="qty">
-                    <button onclick="change(${p[0]}, -1)">−</button>
-                    <span>${x.q}</span>
-                    <button onclick="change(${p[0]}, 1)">+</button>
-                  </div>
-                </div>
-                <button class="trash" onclick="remove(${p[0]})">🗑️</button>
-              </div>`;
-          }).join("")
-        : "<div style='padding:35px;text-align:center;color:#888'>السلة فارغة</div>";
-
-      document.getElementById("grandTotal").textContent = (sub + (method === "delivery" ? 10 : 0)) + " ر.س";
+    const del = e.target.closest('[data-del]');
+    if (del) {
+      cart = cart.filter(i => i.id !== del.dataset.del);
+      updateCartUI();
     }
+  });
 
-    function openCart() {
-      document.getElementById("cartSheet").classList.add("open");
-      document.getElementById("overlay").classList.add("open");
-    }
+  const cartModal = document.getElementById('cartModal');
+  function openCart() { updateCartUI(); cartModal.classList.add('open'); cartModal.setAttribute('aria-hidden', 'false'); }
+  function closeCart() { cartModal.classList.remove('open'); cartModal.setAttribute('aria-hidden', 'true'); }
 
-    function closeCart() {
-      document.getElementById("cartSheet").classList.remove("open");
-      document.getElementById("overlay").classList.remove("open");
-    }
+  document.getElementById('openCartHeader').addEventListener('click', openCart);
+  document.getElementById('floatingCartBtn').addEventListener('click', openCart);
+  document.getElementById('closeCartBtn').addEventListener('click', closeCart);
+  cartModal.addEventListener('click', e => { if (e.target === cartModal) closeCart(); });
 
-    function setMethod(m) {
-      method = m;
-      document.getElementById("pickup").classList.toggle("selected", m === "pickup");
-      document.getElementById("delivery").classList.toggle("selected", m === "delivery");
-      document.querySelector("#pickup .check").textContent = m === "pickup" ? "✓" : "";
-      document.querySelector("#delivery .check").textContent = m === "delivery" ? "✓" : "";
-      document.getElementById("deliveryFee").style.display = m === "delivery" ? "block" : "none";
-      renderCart();
-    }
+  const locationField = document.getElementById('locationField');
+  const deliveryLocation = document.getElementById('deliveryLocation');
+  const optPickupLabel = document.getElementById('optPickupLabel');
+  const optDeliveryLabel = document.getElementById('optDeliveryLabel');
 
-    function checkout() {
-      if (!cart.length) return alert("السلة فارغة");
-      document.getElementById("location").classList.toggle("open", method === "delivery");
-      document.getElementById("modalOverlay").classList.add("open");
-    }
-
-    function closeModal() {
-      document.getElementById("modalOverlay").classList.remove("open");
-    }
-
-    function sendOrder() {
-      let n = document.getElementById("name").value.trim();
-      let p = document.getElementById("phone").value.trim();
-      let a = document.getElementById("address").value.trim();
-
-      if (!n || !p || (method === "delivery" && !a)) {
-        return alert("يرجى إدخال البيانات المطلوبة");
-      }
-
-      let rows = cart.map(x => {
-        let z = products.find(p => p[0] === x.id);
-        return `- ${z[1]} × ${x.q} = ${z[2] * x.q} ر.س`;
-      }).join("\n");
-
-      let sub = cart.reduce((s, x) => s + products.find(p => p[0] === x.id)[2] * x.q, 0);
-      let fee = method === "delivery" ? 10 : 0;
-
-      let msg = `طلب جديد \n\nاسم العميل: ${n}\n رقم الجوال : ${p}\nطريقة الطلب : ${method === "delivery" ? "توصيل" : " استلام من الفرع "}\n${method === "delivery" ? "موقع العميل : " + a + "\n" : ""}\n تفاصيل الطلب:\n${rows}\n\nالمجموع: ${sub} ر.س\nرسوم التوصيل: ${fee} ر.س\nالإجمالي: ${sub + fee} ر.س`;
-
-      window.open("https://wa.me/" + RESTAURANT_WHATSAPP + "?text=" + encodeURIComponent(msg), "_blank");
-      closeModal();
-    }
-
-    /* =========================================================
-       إعداد أحداث البحث والتشغيل الأولي
-       ========================================================= */
-    document.getElementById("search").addEventListener("input", () => {
-      selectCategory(activeCategory);
+  document.querySelectorAll('input[name="fulfillment"]').forEach(radio => {
+    radio.addEventListener('change', () => {
+      const isDelivery = radio.value === 'توصيل' && radio.checked;
+      locationField.style.display = isDelivery ? 'flex' : 'none';
+      deliveryLocation.required = isDelivery;
+      optPickupLabel.classList.toggle('selected', !isDelivery);
+      optDeliveryLabel.classList.toggle('selected', isDelivery);
+      updateCartUI();
     });
+  });
 
-    renderCategories();
-    selectCategory(activeCategory);
-    renderCart();
-  </script>
-  <footer style="text-align: center; padding: 20px; margin-top: 30px; font-size: 15px; border-top: 1px solid #e5e7eb;">
-  <a href="https://nayzak2026.github.io/nayzak/" target="_blank" style="text-decoration: none; color: #222; font-weight: bold;   font-family: 'Cairo', sans-serif; ">
-    صنع بواسطة <span style="color: #e53e3e;">وصلة</span>
-  </a>
-</footer>
+  function cleanPhoneNumber(str) {
+    const arabicNums = ['٠', '١', '٢', '٣', '٤', '٥', '٦', '٧', '٨', '٩'];
+    let clean = str.replace(/[٠-٩]/g, d => arabicNums.indexOf(d)).replace(/[\s\-\+]/g, '');
+    if (clean.startsWith('9665')) clean = '0' + clean.substring(3);
+    else if (clean.startsWith('009665')) clean = '0' + clean.substring(5);
+    return clean;
+  }
+
+  document.getElementById('checkoutForm').addEventListener('submit', e => {
+    e.preventDefault();
+    const errEl = document.getElementById('formError');
+    errEl.style.display = 'none';
+
+    if (cart.length === 0) return;
+
+    const name = document.getElementById('customerName').value.trim();
+    const phone = cleanPhoneNumber(document.getElementById('customerPhone').value.trim());
+    const fulfillment = document.querySelector('input[name="fulfillment"]:checked')?.value || 'استلام من الفرع';
+    const locationText = deliveryLocation.value.trim();
+
+    if (!name) {
+      errEl.textContent = 'الرجاء كتابة اسم العميل.';
+      errEl.style.display = 'block';
+      return;
+    }
+    if (!/^05[0-9]{8}$/.test(phone)) {
+      errEl.textContent = 'الرجاء إدخال رقم جوال سعودي صحيح يبدأ بـ 05 ويتكون من 10 أرقام.';
+      errEl.style.display = 'block';
+      return;
+    }
+    if (fulfillment === 'توصيل' && !locationText) {
+      errEl.textContent = 'الرجاء كتابة موقع التوصيل أو وصف الموقع.';
+      errEl.style.display = 'block';
+      return;
+    }
+
+    const { total } = getCartStats();
+    let msg = `طلب جديد - ${s.name}\n`;
+    msg += `━━━━━━━━━━━━━━\n`;
+    msg += `الاسم: ${name}\n`;
+    msg += `رقم الجوال: ${phone}\n`;
+    msg += `طريقة الاستلام: ${fulfillment}\n`;
+    if (fulfillment === 'توصيل') {
+      msg += `الموقع / الوصف: ${locationText}\n`;
+    }
+    msg += `━━━━━━━━━━━━━━\n`;
+    msg += `تفاصيل الطلب:\n`;
+    cart.forEach((item, idx) => {
+      msg += `${idx + 1}. ${item.name} × ${item.qty} = ${formatPrice(item.price * item.qty)}\n`;
+    });
+    msg += `━━━━━━━━━━━━━━\n`;
+    const fee = getFee();
+    msg += `المجموع: ${formatPrice(total)}\n`;
+    if (fee) msg += `رسوم التوصيل: ${formatPrice(fee)}\n`;
+    msg += `الإجمالي: ${formatPrice(total + fee)}`;
+
+    const a = document.createElement('a');
+    a.href = `https://wa.me/${s.whatsappNumber}?text=${encodeURIComponent(msg)}`;
+    a.target = '_blank'; a.rel = 'noopener noreferrer';
+    document.body.appendChild(a); a.click(); a.remove();
+    closeCart();
+  });
+
+  updateCartUI();
+</script>
 </body>
 </html>
